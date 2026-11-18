@@ -10,53 +10,82 @@
 <body>
 
 <!-- NAVIGATION -->
+<!-- SHARED NAVIGATION START -->
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo" aria-label="Biodenta Home">
-      <img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img">
+    <a href="index.html" class="nav-logo" aria-label="Biodenta home">
+      <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="nav-logo-img">
     </a>
+
     <ul class="nav-menu" role="list">
       <li class="nav-item">
-        <a href="implant-system.html" class="nav-link" data-page="implant-system.html">Tapered Implant System <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <a href="implant-system.html" class="nav-link" data-nav-group="implant">
+          Biodenta Implant System
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
         <div class="dropdown" role="menu">
-          <a href="implant-system.html#implants" class="dropdown-link">Implants</a>
-          <a href="implant-system.html#prosthetic" class="dropdown-link">Prosthetic Components</a>
-          <a href="implant-system.html#mua" class="dropdown-link">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#guided" class="dropdown-link">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#instruments" class="dropdown-link">Surgical Instruments</a>
+          <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
+          <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+          <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
         </div>
       </li>
+
       <li class="nav-item">
-        <a href="cadcam-parts.html" class="nav-link" data-page="cadcam-parts.html">Dentaswiss CAD/CAM <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <a href="cadcam-parts.html" class="nav-link" data-nav-group="cadcam">
+          Dentaswiss CAD/CAM
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
         <div class="dropdown" role="menu">
-          <a href="cadcam-parts.html#prefab4" class="dropdown-link" role="menuitem">PreFab Blank</a>
-          <a href="cadcam-parts.html#ti-bases" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
-          <a href="cadcam-parts.html#scan-bodies" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
+          <a href="prefab-blank.html" class="dropdown-link" role="menuitem">PreFab Blank</a>
+          <a href="ti-base.html" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
+          <a href="scanbody-analog.html" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
           <a href="mua-sleeve.html" class="dropdown-link" role="menuitem">MUA Sleeve</a>
           <a href="compatible-systems.html" class="dropdown-link" role="menuitem">Compatible Systems</a>
         </div>
       </li>
+
       <li class="nav-item"><a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a></li>
+      <li class="nav-item"><a href="downloads.html" class="nav-link" data-page="downloads.html">Resources</a></li>
       <li class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
     </ul>
-    <a href="contact.html" class="btn btn-primary nav-cta active">Contact Us</a>
-    <button class="nav-hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+
+    <a href="contact.html" class="btn btn-primary nav-cta">Contact Us</a>
+    <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
-<div class="nav-mobile" role="dialog">
-  <p class="mobile-section-label">Products</p>
-  <a href="implant-system.html" class="mobile-link">Tapered Implant System</a>
-  <a href="cadcam-parts.html" class="mobile-link">Dentaswiss CAD/CAM</a>
-  <p class="mobile-section-label">Resources</p>
-  <a href="compatible-systems.html" class="mobile-link">Compatible Systems</a>
-  <a href="find-distributor.html" class="mobile-link">Find a Distributor</a>
-  <a href="about.html" class="mobile-link">About</a>
+
+<div class="nav-mobile" role="dialog" aria-label="Mobile navigation">
+  <p class="mobile-section-label">Biodenta Implant System</p>
+  <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
+  <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
+  <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+  <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
+
+  <p class="mobile-section-label">Dentaswiss CAD/CAM</p>
+  <a href="cadcam-parts.html" class="mobile-link" data-nav-group="cadcam">CAD/CAM Overview</a>
+  <a href="prefab-blank.html" class="mobile-link mobile-link-child">PreFab Blank</a>
+  <a href="ti-base.html" class="mobile-link mobile-link-child">Ti Base / Hybrid</a>
+  <a href="scanbody-analog.html" class="mobile-link mobile-link-child">Scanbody &amp; Analog</a>
+  <a href="mua-sleeve.html" class="mobile-link mobile-link-child">MUA Sleeve</a>
+  <a href="compatible-systems.html" class="mobile-link mobile-link-child">Compatible Systems</a>
+
+  <p class="mobile-section-label">Company</p>
+  <a href="find-distributor.html" class="mobile-link" data-page="find-distributor.html">Find a Distributor</a>
+  <a href="downloads.html" class="mobile-link" data-page="downloads.html">Resources &amp; Downloads</a>
+  <a href="about.html" class="mobile-link" data-page="about.html">About</a>
   <a href="contact.html" class="btn btn-primary btn-lg mobile-nav-cta">Contact Us</a>
 </div>
+<!-- SHARED NAVIGATION END -->
 
 
 <!-- PAGE HERO -->
-<header class="page-hero" style="padding-bottom:64px;">
+<header class="page-hero">
   <div class="container">
     <span class="label">Get in Touch</span>
     <h1>Contact Biodenta</h1>
@@ -101,25 +130,6 @@
           </a>
         </div>
 
-        <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px;">
-          <h4 style="margin-bottom:16px;">Direct contacts</h4>
-          <div style="display:flex;flex-direction:column;gap:14px;">
-            <div>
-              <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-brand);margin-bottom:4px;">General Inquiries</div>
-              <a href="mailto:info@biodenta.com" style="font-size:0.9rem;font-weight:500;color:var(--color-text-primary);">info@biodenta.com</a>
-            </div>
-            <hr class="divider">
-            <div>
-              <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-brand);margin-bottom:4px;">APAC — Taiwan</div>
-              <div style="font-size:0.9rem;color:var(--color-text-muted);">Tel <a href="tel:+886222673937" style="color:var(--color-text-primary);font-weight:500;">+886 2 2267 3937</a></div>
-            </div>
-            <hr class="divider">
-            <div>
-              <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-brand);margin-bottom:4px;">EMEA — Switzerland</div>
-              <div style="font-size:0.9rem;color:var(--color-text-muted);">Tel <a href="tel:+41717471111" style="color:var(--color-text-primary);font-weight:500;">+41 71 747 11 11</a></div>
-            </div>
-          </div>
-        </div>
       </div>
 
       <!-- Contact Form -->
@@ -192,23 +202,112 @@
   </div>
 </section>
 
+<!-- REGIONAL DISTRIBUTION HUB -->
+<section id="regional-contacts" style="background:var(--color-surface);">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">Regional Distribution Hub</span>
+      <h2>Regional contacts</h2>
+      <p>For product and distribution inquiries, contact the hub serving your region or visit our distributor directory.</p>
+    </div>
+    <div class="region-grid">
+      <div class="region-card" style="border-color:var(--color-brand);">
+        <div class="region-label">EMEA</div>
+        <h3>Biodenta Swiss AG</h3>
+        <div class="region-detail">16 Tramstrasse, Berneck 9400, Switzerland</div>
+        <div class="region-contact">
+          <a href="tel:+41717471111">Tel +41 71 747 11 11</a>
+          <a href="mailto:sales@biodenta.com">sales@biodenta.com</a>
+        </div>
+      </div>
+      <div class="region-card">
+        <div class="region-label">AMERICAS</div>
+        <h3>Dentaline LLC</h3>
+        <div class="region-detail">500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA</div>
+        <div class="region-contact">
+          <a href="tel:+13322032744">Tel +1 332 203 2744</a>
+          <a href="mailto:support@dentaline.com">support@dentaline.com</a>
+        </div>
+      </div>
+      <div class="region-card">
+        <div class="region-label">Taiwan</div>
+        <h3>Biodenta Corporation</h3>
+        <div class="region-contact">
+          <a href="tel:+886222673937">Tel +886 2 2267 3937</a>
+          <a href="mailto:sales@biodenta.com">sales@biodenta.com</a>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:24px;"><a href="find-distributor.html" class="btn btn-outline">View all distributor contacts</a></p>
+  </div>
+</section>
+
 
 <!-- FOOTER -->
+<!-- SHARED FOOTER START -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo"><img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img" style="filter:brightness(0) invert(1);height:36px;"></a>
-        <p>Swiss-made CAD/CAM parts and Tapered Implant System. ±19 µm precision for labs and clinicians worldwide.</p>
-        <span class="footer-swiss">🇨🇭 Swiss-Made</span>
+        <div class="footer-brand-links" aria-label="Product line shortcuts">
+          <a href="implant-system.html" class="footer-brand-link" aria-label="Biodenta Tapered Implant System">
+            <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="footer-logo">
+          </a>
+          <a href="cadcam-parts.html" class="footer-brand-link footer-dentaswiss-logo" aria-label="DentaSwiss CAD/CAM">
+            <span>Denta</span><strong>Swiss</strong>
+          </a>
+        </div>
+        <p>Total Solution Provider for implant and digital restorative workflows.</p>
+        <span class="footer-swiss">🇨🇭 Swiss Design and Manufacturing for Clinicians and Dental Labs</span>
       </div>
-      <div class="footer-col"><h4>Products</h4><a href="cadcam-parts.html">Dentaswiss CAD/CAM</a><a href="cadcam-parts.html#scan-bodies">Scanbody</a><a href="cadcam-parts.html#ti-bases">Titanium Bases</a><a href="cadcam-parts.html#analog">Analog</a><a href="cadcam-parts.html#prefab4">PreFab Blank</a><a href="implant-system.html">Tapered Implant System</a></div>
-      <div class="footer-col"><h4>Company</h4><a href="compatible-systems.html">Compatible Systems</a><a href="find-distributor.html">Find a Distributor</a><a href="about.html">About Biodenta</a><a href="contact.html">Contact Us</a></div>
-      <div class="footer-col"><h4>Global Offices</h4><div class="footer-contact-item"><strong>APAC</strong><span>Biodenta Corporation Taiwan<br>Tel +886 2 2267 3937</span></div><div class="footer-contact-item"><strong>EMEA</strong><span>Biodenta Swiss AG, Berneck<br>Tel +41 71 747 11 11</span></div><div class="footer-contact-item"><strong>AMERICAS</strong><span>Biodenta North America<br>Gaithersburg, MD USA</span></div></div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="implant-system.html">Tapered Implant System</a>
+        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
+        <a href="mua-solution.html">MUA Solution</a>
+        <a href="guided-surgery.html">Guided Surgery</a>
+        <a href="compatible-systems.html">Compatible Systems</a>
+        <a href="downloads.html">Resources &amp; Downloads</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="find-distributor.html">Find a Distributor</a>
+        <a href="about.html">About Biodenta</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Regional Distribution Hub</h4>
+        <div class="footer-contact-item">
+          <strong>EMEA</strong>
+          <span>Biodenta Swiss AG<br>16 Tramstrasse, Berneck 9400, Switzerland<br>Tel +41 71 747 11 11<br>sales@biodenta.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>AMERICAS</strong>
+          <span>Dentaline LLC<br>500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>Taiwan</strong>
+          <span>Biodenta Corporation<br>Tel +886 2 2267 3937<br>sales@biodenta.com</span>
+        </div>
+      </div>
     </div>
   </div>
-  <div class="container"><div class="footer-bottom"><span>© 2026 Biodenta. All rights reserved.</span><div style="display:flex;gap:20px;"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="contact.html">Contact</a></div></div></div>
+
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Biodenta. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
 </footer>
+<!-- SHARED FOOTER END -->
 
 <script src="js/main.js"></script>
 <script>

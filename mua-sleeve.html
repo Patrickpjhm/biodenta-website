@@ -10,66 +10,85 @@
 <body>
 
 <!-- NAVIGATION -->
+<!-- SHARED NAVIGATION START -->
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo" aria-label="Biodenta Home">
-      <img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img">
+    <a href="index.html" class="nav-logo" aria-label="Biodenta home">
+      <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="nav-logo-img">
     </a>
+
     <ul class="nav-menu" role="list">
       <li class="nav-item">
-        <a href="implant-system.html" class="nav-link" data-page="implant-system.html">
-          Tapered Implant System
-          <svg class="chevron" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <a href="implant-system.html" class="nav-link" data-nav-group="implant">
+          Biodenta Implant System
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
         <div class="dropdown" role="menu">
-          <a href="implant-system.html#implants" class="dropdown-link" role="menuitem">Implants</a>
-          <a href="implant-system.html#prosthetic" class="dropdown-link" role="menuitem">Prosthetic Components</a>
-          <a href="implant-system.html#mua" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#guided" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#instruments" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
+          <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+          <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
         </div>
       </li>
+
       <li class="nav-item">
-        <a href="cadcam-parts.html" class="nav-link active" data-page="cadcam-parts.html">
+        <a href="cadcam-parts.html" class="nav-link" data-nav-group="cadcam">
           Dentaswiss CAD/CAM
-          <svg class="chevron" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
         <div class="dropdown" role="menu">
-          <a href="cadcam-parts.html#prefab4" class="dropdown-link" role="menuitem">PreFab Blank</a>
-          <a href="cadcam-parts.html#ti-bases" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
-          <a href="cadcam-parts.html#scan-bodies" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
+          <a href="prefab-blank.html" class="dropdown-link" role="menuitem">PreFab Blank</a>
+          <a href="ti-base.html" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
+          <a href="scanbody-analog.html" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
           <a href="mua-sleeve.html" class="dropdown-link" role="menuitem">MUA Sleeve</a>
           <a href="compatible-systems.html" class="dropdown-link" role="menuitem">Compatible Systems</a>
         </div>
       </li>
+
       <li class="nav-item"><a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a></li>
+      <li class="nav-item"><a href="downloads.html" class="nav-link" data-page="downloads.html">Resources</a></li>
       <li class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
     </ul>
+
     <a href="contact.html" class="btn btn-primary nav-cta">Contact Us</a>
-    <button class="nav-hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+    <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+
 <div class="nav-mobile" role="dialog" aria-label="Mobile navigation">
-  <p class="mobile-section-label">Products</p>
-  <a href="implant-system.html" class="mobile-link">Tapered Implant System</a>
-  <a href="implant-system.html#mua" class="mobile-link">↳ MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-  <a href="implant-system.html#guided" class="mobile-link">↳ Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-  <a href="cadcam-parts.html" class="mobile-link active">Dentaswiss CAD/CAM</a>
-  <a href="mua-sleeve.html" class="mobile-link active">↳ MUA Sleeve</a>
-  <p class="mobile-section-label">Resources</p>
-  <a href="compatible-systems.html" class="mobile-link">↳ Compatible Systems</a>
-  <a href="find-distributor.html" class="mobile-link">Find a Distributor</a>
-  <a href="about.html" class="mobile-link">About</a>
+  <p class="mobile-section-label">Biodenta Implant System</p>
+  <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
+  <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
+  <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+  <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
+
+  <p class="mobile-section-label">Dentaswiss CAD/CAM</p>
+  <a href="cadcam-parts.html" class="mobile-link" data-nav-group="cadcam">CAD/CAM Overview</a>
+  <a href="prefab-blank.html" class="mobile-link mobile-link-child">PreFab Blank</a>
+  <a href="ti-base.html" class="mobile-link mobile-link-child">Ti Base / Hybrid</a>
+  <a href="scanbody-analog.html" class="mobile-link mobile-link-child">Scanbody &amp; Analog</a>
+  <a href="mua-sleeve.html" class="mobile-link mobile-link-child">MUA Sleeve</a>
+  <a href="compatible-systems.html" class="mobile-link mobile-link-child">Compatible Systems</a>
+
+  <p class="mobile-section-label">Company</p>
+  <a href="find-distributor.html" class="mobile-link" data-page="find-distributor.html">Find a Distributor</a>
+  <a href="downloads.html" class="mobile-link" data-page="downloads.html">Resources &amp; Downloads</a>
+  <a href="about.html" class="mobile-link" data-page="about.html">About</a>
   <a href="contact.html" class="btn btn-primary btn-lg mobile-nav-cta">Contact Us</a>
 </div>
+<!-- SHARED NAVIGATION END -->
 
 
 <!-- PAGE HERO -->
-<header class="page-hero">
+<header class="page-hero page-hero--cadcam-detail">
   <div class="container">
     <span class="label">Dentaswiss CAD/CAM</span>
     <h1>MUA Sleeve</h1>
-    <p>DentaSwiss MUA Sleeve — a precision-milled ceramic coping sleeve for multi-unit abutment restorations. Compatible with 7 major implant brands. Supplied with screw, 2 sets per pack.</p>
   </div>
 </header>
 
@@ -77,9 +96,9 @@
 <div style="background:var(--color-surface);border-bottom:1px solid var(--color-border);position:sticky;top:var(--nav-height);z-index:100;">
   <div class="container">
     <div style="display:flex;gap:0;overflow-x:auto;">
-      <a href="#features" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Features</a>
-      <a href="#compatibility" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Compatibility</a>
-      <a href="#order" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Order Info</a>
+      <a href="#features" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Indication</a>
+      <a href="#compatibility" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Implant Brands</a>
+      <a href="#order" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Application</a>
     </div>
   </div>
 </div>
@@ -92,7 +111,7 @@
       <div>
         <span class="label">Product Overview</span>
         <h2 style="margin-top:12px;">Ceramic coping sleeve for multi-unit abutment workflows</h2>
-        <p style="margin-top:16px;">The DentaSwiss MUA Sleeve is designed for restorations based on Multi-Unit type abutments. It provides a strong, precise fit for ceramic crowns and copings across a wide range of implant platforms.</p>
+        <p style="margin-top:16px;">The DentaSwiss MUA Sleeve is designed for restorations based on Multi-Unit type abutments. It provides a strong, precise fit for ceramic crowns and copings across a wide range of implant platforms. Compatible with 7 major implant brands; supplied with a screw, 2 sets per pack.</p>
         <div class="feature-list" style="margin-top:28px;">
           <div class="feature-item">
             <div class="feature-icon">
@@ -258,26 +277,40 @@
 
 
 <!-- FOOTER -->
-<footer class="footer">
+<!-- SHARED FOOTER START -->
+<footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col footer-brand">
-        <a href="index.html"><img src="images/logo-small.jpg" alt="biodenta®" style="filter:brightness(0) invert(1);height:36px;"></a>
-        <p style="margin-top:16px;font-size:0.875rem;color:var(--color-gray-light);">Swiss-made precision dental components. Distributed globally through authorized partners.</p>
+      <div class="footer-brand">
+        <div class="footer-brand-links" aria-label="Product line shortcuts">
+          <a href="implant-system.html" class="footer-brand-link" aria-label="Biodenta Tapered Implant System">
+            <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="footer-logo">
+          </a>
+          <a href="cadcam-parts.html" class="footer-brand-link footer-dentaswiss-logo" aria-label="DentaSwiss CAD/CAM">
+            <span>Denta</span><strong>Swiss</strong>
+          </a>
+        </div>
+        <p>Total Solution Provider for implant and digital restorative workflows.</p>
+        <span class="footer-swiss">🇨🇭 Swiss Design and Manufacturing for Clinicians and Dental Labs</span>
       </div>
+
       <div class="footer-col">
         <h4>Products</h4>
         <a href="implant-system.html">Tapered Implant System</a>
         <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
-        <a href="mua-sleeve.html">MUA Sleeve</a>
+        <a href="mua-solution.html">MUA Solution</a>
+        <a href="guided-surgery.html">Guided Surgery</a>
         <a href="compatible-systems.html">Compatible Systems</a>
+        <a href="downloads.html">Resources &amp; Downloads</a>
       </div>
+
       <div class="footer-col">
         <h4>Company</h4>
         <a href="find-distributor.html">Find a Distributor</a>
         <a href="about.html">About Biodenta</a>
         <a href="contact.html">Contact Us</a>
       </div>
+
       <div class="footer-col">
         <h4>Regional Distribution Hub</h4>
         <div class="footer-contact-item">
@@ -286,7 +319,7 @@
         </div>
         <div class="footer-contact-item">
           <strong>AMERICAS</strong>
-          <span>Dentaline LLC<br>500 4th Ave Apt.2C<br>Brooklyn NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
+          <span>Dentaline LLC<br>500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
         </div>
         <div class="footer-contact-item">
           <strong>Taiwan</strong>
@@ -295,10 +328,11 @@
       </div>
     </div>
   </div>
+
   <div class="container">
     <div class="footer-bottom">
       <span>© 2026 Biodenta. All rights reserved.</span>
-      <div style="display:flex;gap:20px;">
+      <div class="footer-legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Use</a>
         <a href="contact.html">Contact</a>
@@ -306,6 +340,7 @@
     </div>
   </div>
 </footer>
+<!-- SHARED FOOTER END -->
 
 <script src="js/main.js"></script>
 </body>

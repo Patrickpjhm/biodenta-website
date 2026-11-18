@@ -1,0 +1,24 @@
+# macOS / Office temporary files
+.DS_Store
+**/.DS_Store
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Local editor / preview settings
+.claude/
+
+# Internal source materials — never publish through GitHub Pages
+Reference/
+reference/
+internal/
+incoming-downloads/
+BIODENTA_WEBSITE_BRIEF.md
+biodenta-content.xlsx
+biodenta-sitemap.xlsx
+
+# Raw/source image libraries. Only assets/images is deployable.
+/images/
+
+# Local helper scripts
+serve.py

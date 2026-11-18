@@ -1,0 +1,11 @@
+title: Biodenta
+description: Total Solution Provider for implant and digital restorative workflows.
+exclude:
+  - components
+  - scripts
+  - README.md
+  - internal
+  - Reference
+  - reference
+  - biodenta-content.xlsx
+  - biodenta-sitemap.xlsx

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guided Surgery — Biodenta</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<!-- SHARED NAVIGATION START -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Biodenta home">
+      <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="nav-logo-img">
+    </a>
+
+    <ul class="nav-menu" role="list">
+      <li class="nav-item">
+        <a href="implant-system.html" class="nav-link" data-nav-group="implant">
+          Biodenta Implant System
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="dropdown" role="menu">
+          <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
+          <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+          <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a href="cadcam-parts.html" class="nav-link" data-nav-group="cadcam">
+          Dentaswiss CAD/CAM
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="dropdown" role="menu">
+          <a href="prefab-blank.html" class="dropdown-link" role="menuitem">PreFab Blank</a>
+          <a href="ti-base.html" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
+          <a href="scanbody-analog.html" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
+          <a href="mua-sleeve.html" class="dropdown-link" role="menuitem">MUA Sleeve</a>
+          <a href="compatible-systems.html" class="dropdown-link" role="menuitem">Compatible Systems</a>
+        </div>
+      </li>
+
+      <li class="nav-item"><a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a></li>
+      <li class="nav-item"><a href="downloads.html" class="nav-link" data-page="downloads.html">Resources</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
+    </ul>
+
+    <a href="contact.html" class="btn btn-primary nav-cta">Contact Us</a>
+    <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="nav-mobile" role="dialog" aria-label="Mobile navigation">
+  <p class="mobile-section-label">Biodenta Implant System</p>
+  <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
+  <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
+  <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+  <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
+
+  <p class="mobile-section-label">Dentaswiss CAD/CAM</p>
+  <a href="cadcam-parts.html" class="mobile-link" data-nav-group="cadcam">CAD/CAM Overview</a>
+  <a href="prefab-blank.html" class="mobile-link mobile-link-child">PreFab Blank</a>
+  <a href="ti-base.html" class="mobile-link mobile-link-child">Ti Base / Hybrid</a>
+  <a href="scanbody-analog.html" class="mobile-link mobile-link-child">Scanbody &amp; Analog</a>
+  <a href="mua-sleeve.html" class="mobile-link mobile-link-child">MUA Sleeve</a>
+  <a href="compatible-systems.html" class="mobile-link mobile-link-child">Compatible Systems</a>
+
+  <p class="mobile-section-label">Company</p>
+  <a href="find-distributor.html" class="mobile-link" data-page="find-distributor.html">Find a Distributor</a>
+  <a href="downloads.html" class="mobile-link" data-page="downloads.html">Resources &amp; Downloads</a>
+  <a href="about.html" class="mobile-link" data-page="about.html">About</a>
+  <a href="contact.html" class="btn btn-primary btn-lg mobile-nav-cta">Contact Us</a>
+</div>
+<!-- SHARED NAVIGATION END -->
+
+<header class="page-hero">
+  <div class="container">
+    <span class="label">Tapered Implant System</span>
+    <h1>Guided Surgery</h1>
+  </div>
+</header>
+
+<!-- SUB-NAV -->
+<div style="background:var(--color-surface);border-bottom:1px solid var(--color-border);position:sticky;top:var(--nav-height);z-index:100;">
+  <div class="container">
+    <div style="display:flex;gap:0;overflow-x:auto;">
+      <a href="#instruments" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)';" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent';">Guided Surgical Instruments</a>
+      <a href="#software-system" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)';" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent';">Software & System</a>
+      <a href="#application" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)';" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent';">Application</a>
+    </div>
+  </div>
+</div>
+
+<section id="instruments" style="background:var(--color-bg);padding-block:64px;">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">BioGuide System</span>
+      <h2>Guided Surgical Instruments</h2>
+      <p>BioGuide precision instruments — engineered for bone preservation and placement accuracy &lt;0.7 mm, versus 1.2–1.5 mm with freehand technique.</p>
+    </div>
+    <div class="grid-3" style="margin-top:48px;">
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Fixed Metal Sleeves</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Precision-machined metal sleeves embedded in the surgical guide constrain the drill to a predetermined path. Fixed sleeves provide maximum rigidity and accuracy — the key to achieving sub-0.7 mm placement deviation.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Anchor Pins</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Anchor pins stabilize the surgical guide on the bone surface before drilling begins. Essential for tissue-supported and bone-supported guides — ensuring the guide stays fixed during the full surgical procedure.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>BioGuide Drills</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Guided surgery drills with stopper mechanisms — sized to match each implant platform and guided precisely by the sleeve. Depth-controlled drilling prevents perforation of critical anatomical structures.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Direct Implant Drivers (DID)</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Guided implant drivers allow fully guided placement — the implant is delivered through the sleeve to final position without removing the surgical guide. Enables immediate provisionalization workflows.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Metal Container Kit</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">The BioGuide surgical kit is supplied in an autoclavable metal container. It includes:</p>
+        <ul class="content-list content-list--small">
+          <li>Tap and adaptor</li>
+          <li>Anchor pin drill and anchor pins</li>
+          <li>Platform-specific drills</li>
+        </ul>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">TFDA approved.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Precision Claim</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);"><strong style="color:var(--color-brand);">Freehand: 1.2–1.5 mm deviation. BioGuide: &lt;0.7 mm.</strong> The difference matters clinically — especially in narrow ridges, near vital structures, and when planning immediate loading.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="software-system" style="background:var(--color-surface);padding-block:64px;">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">Digital Planning</span>
+      <h2>Software &amp; System</h2>
+      <p>A fully digital workflow from CBCT scan to surgical guide to final restoration — open system, compatible with leading planning and design software.</p>
+    </div>
+    <div style="margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;">
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px;">
+          <strong>Step 1 — CBCT + IOS</strong>
+          <p style="font-size:0.875rem;margin-top:6px;color:var(--color-text-muted);">Merge CBCT scan data with intraoral scan (IOS) for complete 3D patient model. Supports direct IOS + CBCT integration through 3Shape.</p>
+        </div>
+        <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px;">
+          <strong>Step 2 — Digital Implant Planning</strong>
+          <p style="font-size:0.875rem;margin-top:6px;color:var(--color-text-muted);">Plan implant position, angulation, and depth virtually. 3Shape recommended — full Biodenta implant library available for digital planning with virtual MUA placement.</p>
+        </div>
+        <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px;">
+          <strong>Step 3 — Surgical Guide Design &amp; Print</strong>
+          <p style="font-size:0.875rem;margin-top:6px;color:var(--color-text-muted);">Generate surgical guide STL from implant plan. No limitations on 3D printer selection (open STL). Metal sleeves are embedded in the printed guide.</p>
+        </div>
+        <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px;">
+          <strong>Step 4 — Fully Guided Surgery</strong>
+          <p style="font-size:0.875rem;margin-top:6px;color:var(--color-text-muted);">Execute the plan intraorally with BioGuide instruments. Positioning verified radiographically post-placement. Option for immediate temporary prosthesis delivery.</p>
+        </div>
+      </div>
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:36px;">
+        <h3 style="margin-bottom:20px;">Compatible Software</h3>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="padding:14px 16px;background:var(--color-surface);border-radius:var(--radius-md);font-size:0.875rem;"><strong>3Shape</strong> — Recommended; full Biodenta library integrated</div>
+          <div style="padding:14px 16px;background:var(--color-surface);border-radius:var(--radius-md);font-size:0.875rem;"><strong>Exocad</strong> — Compatible via open STL format</div>
+          <div style="padding:14px 16px;background:var(--color-surface);border-radius:var(--radius-md);font-size:0.875rem;"><strong>CNC Output</strong> — VHF, Imes-icore and others (open STL)</div>
+          <div style="padding:14px 16px;background:var(--color-surface);border-radius:var(--radius-md);font-size:0.875rem;"><strong>3D Printing</strong> — No restrictions; open STL format</div>
+        </div>
+        <div style="margin-top:20px;padding:16px;background:var(--color-brand-light);border-radius:var(--radius-md);">
+          <p style="font-size:0.875rem;"><strong>TFDA Approved</strong> — The BioGuide surgical guide system holds TFDA registration. FDA and CE documentation available.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="application" style="background:var(--color-bg);padding-block:64px;">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">Clinical Scenarios</span>
+      <h2>Application</h2>
+      <p>BioGuide supports tooth-supported, tissue-supported, and bone-supported guide types — covering the full range of partially and fully edentulous clinical situations.</p>
+    </div>
+    <div style="margin-top:40px;overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;background:var(--color-bg);border-radius:var(--radius-lg);overflow:hidden;font-size:0.875rem;">
+        <thead>
+          <tr style="background:var(--color-brand);color:white;">
+            <th style="padding:14px 20px;text-align:left;">Guide Type</th>
+            <th style="padding:14px 20px;text-align:left;">Support</th>
+            <th style="padding:14px 20px;text-align:left;">Indication</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--color-border);">
+            <td style="padding:14px 20px;font-weight:600;">Tooth-Supported</td>
+            <td style="padding:14px 20px;">Remaining teeth</td>
+            <td style="padding:14px 20px;">Partially edentulous — most stable, highest accuracy</td>
+          </tr>
+          <tr style="border-bottom:1px solid var(--color-border);background:var(--color-surface);">
+            <td style="padding:14px 20px;font-weight:600;">Tissue-Supported</td>
+            <td style="padding:14px 20px;">Soft tissue / mucosa</td>
+            <td style="padding:14px 20px;">Fully edentulous with stable soft tissue contour</td>
+          </tr>
+          <tr>
+            <td style="padding:14px 20px;font-weight:600;">Bone-Supported</td>
+            <td style="padding:14px 20px;">Exposed alveolar bone (flap)</td>
+            <td style="padding:14px 20px;">Fully edentulous, complex anatomy — requires anchor pins</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid-3" style="margin-top:32px;">
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Full-Arch Fixed Restorations</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Guided placement can support full-arch fixed restorations on 4–8 implants. The implant number, positions, and use of anchor-pin stabilization depend on the treating clinician's assessment.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Single / Multiple Units</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Tooth-supported guide for single and multiple unit implant placement — ideal for minimal invasive flapless surgery with immediate provisionalization.</p>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <h4>Sinus Region Placement</h4>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Digital planning enables exact depth and angulation control in the maxillary posterior region — reducing sinus membrane risk and enabling simultaneous internal sinus elevation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHARED FOOTER START -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-links" aria-label="Product line shortcuts">
+          <a href="implant-system.html" class="footer-brand-link" aria-label="Biodenta Tapered Implant System">
+            <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="footer-logo">
+          </a>
+          <a href="cadcam-parts.html" class="footer-brand-link footer-dentaswiss-logo" aria-label="DentaSwiss CAD/CAM">
+            <span>Denta</span><strong>Swiss</strong>
+          </a>
+        </div>
+        <p>Total Solution Provider for implant and digital restorative workflows.</p>
+        <span class="footer-swiss">🇨🇭 Swiss Design and Manufacturing for Clinicians and Dental Labs</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="implant-system.html">Tapered Implant System</a>
+        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
+        <a href="mua-solution.html">MUA Solution</a>
+        <a href="guided-surgery.html">Guided Surgery</a>
+        <a href="compatible-systems.html">Compatible Systems</a>
+        <a href="downloads.html">Resources &amp; Downloads</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="find-distributor.html">Find a Distributor</a>
+        <a href="about.html">About Biodenta</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Regional Distribution Hub</h4>
+        <div class="footer-contact-item">
+          <strong>EMEA</strong>
+          <span>Biodenta Swiss AG<br>16 Tramstrasse, Berneck 9400, Switzerland<br>Tel +41 71 747 11 11<br>sales@biodenta.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>AMERICAS</strong>
+          <span>Dentaline LLC<br>500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>Taiwan</strong>
+          <span>Biodenta Corporation<br>Tel +886 2 2267 3937<br>sales@biodenta.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Biodenta. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- SHARED FOOTER END -->
+<script src="js/main.js"></script>
+</body>
+</html>

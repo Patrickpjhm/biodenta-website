@@ -31,10 +31,31 @@
     });
   }
 
-  /* ── Set active nav link ── */
+  /* ── Set active navigation state ── */
   const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+  const pageGroups = {
+    implant: [
+      'implant-system.html', 'tapered-implants.html', 'surgical-instruments.html',
+      'prosthetic-components.html', 'mua-solution.html', 'guided-surgery.html'
+    ],
+    cadcam: [
+      'cadcam-parts.html', 'prefab-blank.html', 'ti-base.html',
+      'scanbody-analog.html', 'mua-sleeve.html', 'compatible-systems.html'
+    ]
+  };
+
   document.querySelectorAll('.nav-link[data-page], .mobile-link[data-page]').forEach(link => {
     if (link.dataset.page === currentPath) link.classList.add('active');
+  });
+
+  document.querySelectorAll('[data-nav-group]').forEach(link => {
+    const pages = pageGroups[link.dataset.navGroup] || [];
+    if (pages.includes(currentPath)) link.classList.add('active');
+  });
+
+  document.querySelectorAll('.dropdown-link, .mobile-link-child').forEach(link => {
+    const linkPath = link.getAttribute('href')?.split('#')[0];
+    if (linkPath === currentPath) link.classList.add('active');
   });
 
   /* ── Smooth scroll for anchor links ── */

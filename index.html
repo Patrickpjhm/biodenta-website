@@ -5,279 +5,162 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Biodenta — Swiss-Made CAD/CAM Parts & Tapered Implant System</title>
   <meta name="description" content="Biodenta delivers Swiss-made precision scanbody, titanium bases, analog and milling blanks compatible with major implant brands — plus a complete Tapered Implant System." />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=20260923-3" />
 </head>
 <body>
 
 <!-- ══════════════ NAVIGATION ══════════════ -->
+<!-- SHARED NAVIGATION START -->
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo" aria-label="Biodenta Home">
-      <img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img">
+    <a href="index.html" class="nav-logo" aria-label="Biodenta home">
+      <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="nav-logo-img">
     </a>
 
     <ul class="nav-menu" role="list">
       <li class="nav-item">
-        <a href="implant-system.html" class="nav-link" data-page="implant-system.html">
-          Tapered Implant System
-          <svg class="chevron" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <a href="implant-system.html" class="nav-link" data-nav-group="implant">
+          Biodenta Implant System
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
         <div class="dropdown" role="menu">
-          <a href="implant-system.html#implants" class="dropdown-link" role="menuitem">Implants</a>
-          <a href="implant-system.html#prosthetic" class="dropdown-link" role="menuitem">Prosthetic Components</a>
-          <a href="implant-system.html#mua" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#guided" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#instruments" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
+          <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+          <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
         </div>
       </li>
+
       <li class="nav-item">
-        <a href="cadcam-parts.html" class="nav-link" data-page="cadcam-parts.html">
+        <a href="cadcam-parts.html" class="nav-link" data-nav-group="cadcam">
           Dentaswiss CAD/CAM
-          <svg class="chevron" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
         <div class="dropdown" role="menu">
-          <a href="cadcam-parts.html#prefab4" class="dropdown-link" role="menuitem">PreFab Blank</a>
-          <a href="cadcam-parts.html#ti-bases" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
-          <a href="cadcam-parts.html#scan-bodies" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
+          <a href="prefab-blank.html" class="dropdown-link" role="menuitem">PreFab Blank</a>
+          <a href="ti-base.html" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
+          <a href="scanbody-analog.html" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
           <a href="mua-sleeve.html" class="dropdown-link" role="menuitem">MUA Sleeve</a>
           <a href="compatible-systems.html" class="dropdown-link" role="menuitem">Compatible Systems</a>
         </div>
       </li>
-      <li class="nav-item">
-        <a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a>
-      </li>
-      <li class="nav-item">
-        <a href="about.html" class="nav-link" data-page="about.html">About</a>
-      </li>
+
+      <li class="nav-item"><a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a></li>
+      <li class="nav-item"><a href="downloads.html" class="nav-link" data-page="downloads.html">Resources</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
     </ul>
 
     <a href="contact.html" class="btn btn-primary nav-cta">Contact Us</a>
-
     <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 
-<!-- Mobile Menu -->
 <div class="nav-mobile" role="dialog" aria-label="Mobile navigation">
-  <p class="mobile-section-label">Products</p>
-  <a href="implant-system.html" class="mobile-link" data-page="implant-system.html">Tapered Implant System</a>
-  <a href="implant-system.html#mua" class="mobile-link">↳ MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-  <a href="implant-system.html#guided" class="mobile-link">↳ Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-  <a href="cadcam-parts.html" class="mobile-link" data-page="cadcam-parts.html">Dentaswiss CAD/CAM</a>
+  <p class="mobile-section-label">Biodenta Implant System</p>
+  <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
+  <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
+  <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+  <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
 
-  <p class="mobile-section-label">Resources</p>
-  <a href="compatible-systems.html" class="mobile-link" data-page="compatible-systems.html">↳ Compatible Systems</a>
+  <p class="mobile-section-label">Dentaswiss CAD/CAM</p>
+  <a href="cadcam-parts.html" class="mobile-link" data-nav-group="cadcam">CAD/CAM Overview</a>
+  <a href="prefab-blank.html" class="mobile-link mobile-link-child">PreFab Blank</a>
+  <a href="ti-base.html" class="mobile-link mobile-link-child">Ti Base / Hybrid</a>
+  <a href="scanbody-analog.html" class="mobile-link mobile-link-child">Scanbody &amp; Analog</a>
+  <a href="mua-sleeve.html" class="mobile-link mobile-link-child">MUA Sleeve</a>
+  <a href="compatible-systems.html" class="mobile-link mobile-link-child">Compatible Systems</a>
+
+  <p class="mobile-section-label">Company</p>
   <a href="find-distributor.html" class="mobile-link" data-page="find-distributor.html">Find a Distributor</a>
+  <a href="downloads.html" class="mobile-link" data-page="downloads.html">Resources &amp; Downloads</a>
   <a href="about.html" class="mobile-link" data-page="about.html">About</a>
-
   <a href="contact.html" class="btn btn-primary btn-lg mobile-nav-cta">Contact Us</a>
 </div>
+<!-- SHARED NAVIGATION END -->
 <!-- ══════════════ END NAVIGATION ══════════════ -->
 
 
 <!-- ══════════════ HERO ══════════════ -->
-<section class="hero" style="background-image:url('images/photos/hero-apple-girl.jpg');background-size:75%;background-position:right top;background-repeat:no-repeat;">
-  <div style="position:absolute;inset:0;background:linear-gradient(100deg,rgba(26,26,26,0.92) 0%,rgba(26,26,26,0.82) 50%,rgba(26,26,26,0.55) 100%);"></div>
+<section class="hero" style="background-image:url('assets/images/lifestyle/apple-woman-hero.jpg');background-size:72% auto;background-position:calc(100% + 100px) top;background-repeat:no-repeat;">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,26,26,0.96) 0%,rgba(26,26,26,0.88) 50%,rgba(26,26,26,0.32) 78%,rgba(26,26,26,0.10) 100%);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="hero-content">
-      <h1>CAD/CAM parts that work with <em>your</em> implant system</h1>
-      <p class="hero-subtitle">Swiss-made precision scanbody, titanium bases, analog, and milling blanks — compatible with major implant brands. Plus a complete Tapered Implant System for end-to-end workflows.</p>
-      <div class="hero-ctas">
-        <a href="implant-system.html" class="btn btn-primary btn-lg">I'm a dentist</a>
-        <a href="cadcam-parts.html" class="btn btn-white btn-lg">I work in a dental lab</a>
+      <h1 class="hero-brand-title">Biodenta · Your Total Solution Provider</h1>
+      <p class="hero-message">Two connected workflows. <em>One total solution.</em></p>
+      <p class="hero-subtitle">Choose the path that matches your work to explore Biodenta's implant and digital restorative solutions.</p>
+      <div class="hero-paths">
+        <article class="hero-path hero-path-dentist">
+          <span class="hero-path-label">For Dentists</span>
+          <h2>Tapered Implant System</h2>
+          <p>Explore a coordinated implant workflow built around tapered implant design, B0/B1/B2 platforms, the Tight-Fit connection, prosthetic components, MUA Solution and guided surgery.</p>
+          <a href="implant-system.html" class="btn btn-primary">I'm a dentist</a>
+        </article>
+        <article class="hero-path hero-path-lab">
+          <span class="hero-path-label">For Dental Labs</span>
+          <h2>Dentaswiss CAD/CAM</h2>
+          <p>Find open-system PreFab blanks, Ti Base and Hybrid components, Scanbody and Analog solutions, MUA Sleeves, and compatibility information for digital workflows.</p>
+          <a href="cadcam-parts.html" class="btn btn-white">I work in a dental lab</a>
+        </article>
       </div>
     </div>
   </div>
 </section>
 
 
-<!-- ══════════════ DUAL AUDIENCE CARDS ══════════════ -->
-<section class="audience-section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">Who we serve</span>
-      <h2>Two product lines. Two clear paths.</h2>
-      <p>Whether you run a dental lab or a clinic, Biodenta has a precision Swiss-made solution built for your workflow.</p>
+<!-- ══════════════ ESSENTIAL LINKS ══════════════ -->
+<section class="home-essentials" aria-label="Essential Biodenta information">
+  <div class="container home-essentials-grid">
+    <div class="home-essential-statement">
+      <span class="label">Total Solution Provider</span>
+      <p>Implant and digital restorative workflows from one partner.</p>
     </div>
-
-    <div class="audience-grid">
-      <a href="implant-system.html" class="audience-card">
-        <div class="audience-icon">
-          <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M14 3l4 6H10l4-6z" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M10 9v10a4 4 0 008 0V9" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div>
-          <span class="label">For Dentists</span>
-          <h3>Tapered Implant System</h3>
-        </div>
-        <p>A complete implant ecosystem — from surgical placement to final restoration. Only Biodenta implants unlock the full MUA Solution and Guided Surgery workflow.</p>
-        <ul style="font-size:0.875rem;color:var(--color-text-muted);display:flex;flex-direction:column;gap:6px;padding-left:0;">
-          <li>✓ Tapered Implants &amp; Prosthetics</li>
-          <li>✓ Multi-Use Abutment (MUA) Solution</li>
-          <li>✓ Guided Surgery System</li>
-        </ul>
-        <span class="audience-arrow">
-          Explore Implant System
-          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" width="16" height="16"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-      </a>
-
-      <a href="cadcam-parts.html" class="audience-card">
-        <div class="audience-icon">
-          <svg viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
-            <path d="M10 4v8L5 20a2 2 0 001.8 2.9h14.4A2 2 0 0023 20l-5-8V4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M8 4h12" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div>
-          <span class="label">For Dental Labs</span>
-          <h3>Dentaswiss CAD/CAM</h3>
-        </div>
-        <p>Open-system scanbody, Ti-bases, analog, and PreFab blank. Compatible with major implant brands and CAD/CAM workflows — delivered with Swiss ±19 µm precision.</p>
-        <ul style="font-size:0.875rem;color:var(--color-text-muted);display:flex;flex-direction:column;gap:6px;padding-left:0;">
-          <li>✓ Scanbody &amp; Titanium Bases</li>
-          <li>✓ Analog &amp; PreFab Blank</li>
-          <li>✓ Compatible with Straumann, Nobel, Osstem &amp; more</li>
-        </ul>
-        <span class="audience-arrow">
-          Explore CAD/CAM Parts
-          <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" width="16" height="16"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-      </a>
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════ TRUST SIGNALS ══════════════ -->
-<section class="trust-section">
-  <div class="container">
-    <div class="trust-grid">
-      <div class="trust-item">
-        <div class="trust-number">±19 µm</div>
-        <h4>Swiss Milling Precision</h4>
-        <p>University-validated accuracy across every CAD/CAM component we manufacture.</p>
-      </div>
-      <div class="trust-item">
-        <div class="trust-number">FDA</div>
-        <h4>510(k) Documentation</h4>
-        <p>Class II medical device compliance support for your regulatory submissions.</p>
-      </div>
-      <div class="trust-item">
-        <div class="trust-number">Open</div>
-        <h4>System Compatible</h4>
-        <p>No lock-in. Our CAD/CAM parts work with major implant brands and software.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════ WORKFLOW ══════════════ -->
-<section class="workflow-section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">How it works</span>
-      <h2>From implant to final restoration</h2>
-      <p>Biodenta CAD/CAM parts fit seamlessly into the existing workflow between clinic, lab, and distributor.</p>
-    </div>
-
-    <div class="workflow-steps">
-      <div class="workflow-step">
-        <div class="step-number">1</div>
-        <h4>Clinic places implant</h4>
-        <p>Any major brand — or Biodenta's own Tapered Implant</p>
-      </div>
-      <div class="workflow-step">
-        <div class="step-number">2</div>
-        <h4>Lab receives the case</h4>
-        <p>Dental lab technician starts the CAD/CAM milling workflow</p>
-      </div>
-      <div class="workflow-step">
-        <div class="step-number">3</div>
-        <h4>Lab orders Biodenta parts</h4>
-        <p>Scanbody, Ti-bases, and analog — ordered via distributor</p>
-      </div>
-      <div class="workflow-step">
-        <div class="step-number">4</div>
-        <h4>Final restoration delivered</h4>
-        <p>Swiss-precision components ensure perfect-fit results</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════ COMPATIBLE BRANDS TEASER ══════════════ -->
-<section class="brands-section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">Open System</span>
-      <h2>Works with the implants you already use</h2>
-      <p>Our CAD/CAM parts are engineered to be compatible with leading implant systems. More brands being added continuously.</p>
-    </div>
-
-    <div class="brands-grid">
-      <span class="brand-chip primary">Biodenta (Full Support)</span>
-      <span class="brand-chip">Straumann</span>
-      <span class="brand-chip">Nobel Biocare</span>
-      <span class="brand-chip">Osstem</span>
-      <span class="brand-chip">Zimmer Biomet</span>
-      <span class="brand-chip" style="border-style:dashed;color:var(--color-text-light);">+ More coming soon</span>
-    </div>
-
-    <div style="text-align:center;">
-      <a href="compatible-systems.html" class="btn btn-outline">View All Compatible Systems</a>
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════ CTA STRIP ══════════════ -->
-<section style="background:var(--color-brand);padding-block:64px;">
-  <div class="container" style="text-align:center;">
-    <span class="label" style="color:rgba(255,255,255,0.7);">Get started</span>
-    <h2 style="color:white;margin-top:12px;">Find your local Biodenta distributor</h2>
-    <p style="color:rgba(255,255,255,0.75);margin-top:12px;max-width:480px;margin-inline:auto;">Our network of authorised distributors in APAC, EMEA, and the Americas is ready to support your lab or clinic.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
-      <a href="find-distributor.html" class="btn btn-white btn-lg">Find a Distributor</a>
-      <a href="contact.html" class="btn btn-lg" style="border:2px solid rgba(255,255,255,0.4);color:white;">Contact Biodenta</a>
-    </div>
+    <a href="find-distributor.html" class="home-essential-link">
+      <span>Regional support</span>
+      <strong>Find a Distributor →</strong>
+    </a>
+    <a href="downloads.html" class="home-essential-link">
+      <span>Technical information</span>
+      <strong>Resources &amp; Downloads →</strong>
+    </a>
   </div>
 </section>
 
 
 <!-- ══════════════ FOOTER ══════════════ -->
+<!-- SHARED FOOTER START -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo" aria-label="Biodenta"><img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img" style="filter:brightness(0) invert(1);height:36px;"></a>
-        <p>Swiss-made CAD/CAM parts and Tapered Implant System. Manufactured to ±19 µm precision for dental labs and clinicians worldwide.</p>
-        <span class="footer-swiss">
-          🇨🇭 Swiss-Made
-        </span>
+        <div class="footer-brand-links" aria-label="Product line shortcuts">
+          <a href="implant-system.html" class="footer-brand-link" aria-label="Biodenta Tapered Implant System">
+            <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="footer-logo">
+          </a>
+          <a href="cadcam-parts.html" class="footer-brand-link footer-dentaswiss-logo" aria-label="DentaSwiss CAD/CAM">
+            <span>Denta</span><strong>Swiss</strong>
+          </a>
+        </div>
+        <p>Total Solution Provider for implant and digital restorative workflows.</p>
+        <span class="footer-swiss">🇨🇭 Swiss Design and Manufacturing for Clinicians and Dental Labs</span>
       </div>
 
       <div class="footer-col">
         <h4>Products</h4>
-        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
-        <a href="cadcam-parts.html#scan-bodies">Scanbody</a>
-        <a href="cadcam-parts.html#ti-bases">Titanium Bases</a>
-        <a href="cadcam-parts.html#analog">Analog</a>
-        <a href="cadcam-parts.html#prefab4">PreFab Blank</a>
         <a href="implant-system.html">Tapered Implant System</a>
-        <a href="implant-system.html#mua">MUA Solution</a>
-        <a href="implant-system.html#guided">Guided Surgery</a>
+        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
+        <a href="mua-solution.html">MUA Solution</a>
+        <a href="guided-surgery.html">Guided Surgery</a>
+        <a href="compatible-systems.html">Compatible Systems</a>
+        <a href="downloads.html">Resources &amp; Downloads</a>
       </div>
 
       <div class="footer-col">
         <h4>Company</h4>
-        <a href="compatible-systems.html">Compatible Systems</a>
         <a href="find-distributor.html">Find a Distributor</a>
         <a href="about.html">About Biodenta</a>
         <a href="contact.html">Contact Us</a>
@@ -291,7 +174,7 @@
         </div>
         <div class="footer-contact-item">
           <strong>AMERICAS</strong>
-          <span>Dentaline LLC<br>500 4th Ave Apt.2C<br>Brooklyn NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
+          <span>Dentaline LLC<br>500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
         </div>
         <div class="footer-contact-item">
           <strong>Taiwan</strong>
@@ -304,7 +187,7 @@
   <div class="container">
     <div class="footer-bottom">
       <span>© 2026 Biodenta. All rights reserved.</span>
-      <div style="display:flex;gap:20px;">
+      <div class="footer-legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Use</a>
         <a href="contact.html">Contact</a>
@@ -312,6 +195,7 @@
     </div>
   </div>
 </footer>
+<!-- SHARED FOOTER END -->
 
 <script src="js/main.js"></script>
 </body>

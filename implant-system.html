@@ -3,76 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tapered Implant System — Biodenta</title>
+  <title>Biodenta Implant System — Biodenta</title>
   <meta name="description" content="Biodenta's complete Tapered Implant System — implants, prosthetics, MUA Solution, Guided Surgery, and surgical instruments. Swiss-made for clinicians and distributors." />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=20261118-1" />
 </head>
 <body>
 
 <!-- NAVIGATION -->
+<!-- SHARED NAVIGATION START -->
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo" aria-label="Biodenta Home">
-      <img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img">
+    <a href="index.html" class="nav-logo" aria-label="Biodenta home">
+      <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="nav-logo-img">
     </a>
+
     <ul class="nav-menu" role="list">
       <li class="nav-item">
-        <a href="implant-system.html" class="nav-link active" data-page="implant-system.html">
-          Tapered Implant System
-          <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <a href="implant-system.html" class="nav-link" data-nav-group="implant">
+          Biodenta Implant System
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
         <div class="dropdown" role="menu">
-          <a href="#implants" class="dropdown-link">Implants</a>
-          <a href="#prosthetic" class="dropdown-link">Prosthetic Components</a>
-          <a href="#mua" class="dropdown-link">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="#guided" class="dropdown-link">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="#instruments" class="dropdown-link">Surgical Instruments</a>
+          <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
+          <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+          <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
         </div>
       </li>
+
       <li class="nav-item">
-        <a href="cadcam-parts.html" class="nav-link" data-page="cadcam-parts.html">
+        <a href="cadcam-parts.html" class="nav-link" data-nav-group="cadcam">
           Dentaswiss CAD/CAM
-          <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
         <div class="dropdown" role="menu">
-          <a href="cadcam-parts.html#prefab4" class="dropdown-link" role="menuitem">PreFab Blank</a>
-          <a href="cadcam-parts.html#ti-bases" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
-          <a href="cadcam-parts.html#scan-bodies" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
+          <a href="prefab-blank.html" class="dropdown-link" role="menuitem">PreFab Blank</a>
+          <a href="ti-base.html" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
+          <a href="scanbody-analog.html" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
           <a href="mua-sleeve.html" class="dropdown-link" role="menuitem">MUA Sleeve</a>
           <a href="compatible-systems.html" class="dropdown-link" role="menuitem">Compatible Systems</a>
         </div>
       </li>
+
       <li class="nav-item"><a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a></li>
+      <li class="nav-item"><a href="downloads.html" class="nav-link" data-page="downloads.html">Resources</a></li>
       <li class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
     </ul>
+
     <a href="contact.html" class="btn btn-primary nav-cta">Contact Us</a>
-    <button class="nav-hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+    <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+
 <div class="nav-mobile" role="dialog" aria-label="Mobile navigation">
-  <p class="mobile-section-label">Products</p>
-  <a href="implant-system.html" class="mobile-link active">Tapered Implant System</a>
-  <a href="#mua" class="mobile-link">↳ MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-  <a href="#guided" class="mobile-link">↳ Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-  <a href="cadcam-parts.html" class="mobile-link">Dentaswiss CAD/CAM</a>
-  <p class="mobile-section-label">Resources</p>
-  <a href="compatible-systems.html" class="mobile-link">Compatible Systems</a>
-  <a href="find-distributor.html" class="mobile-link">Find a Distributor</a>
-  <a href="about.html" class="mobile-link">About</a>
+  <p class="mobile-section-label">Biodenta Implant System</p>
+  <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
+  <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
+  <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+  <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
+
+  <p class="mobile-section-label">Dentaswiss CAD/CAM</p>
+  <a href="cadcam-parts.html" class="mobile-link" data-nav-group="cadcam">CAD/CAM Overview</a>
+  <a href="prefab-blank.html" class="mobile-link mobile-link-child">PreFab Blank</a>
+  <a href="ti-base.html" class="mobile-link mobile-link-child">Ti Base / Hybrid</a>
+  <a href="scanbody-analog.html" class="mobile-link mobile-link-child">Scanbody &amp; Analog</a>
+  <a href="mua-sleeve.html" class="mobile-link mobile-link-child">MUA Sleeve</a>
+  <a href="compatible-systems.html" class="mobile-link mobile-link-child">Compatible Systems</a>
+
+  <p class="mobile-section-label">Company</p>
+  <a href="find-distributor.html" class="mobile-link" data-page="find-distributor.html">Find a Distributor</a>
+  <a href="downloads.html" class="mobile-link" data-page="downloads.html">Resources &amp; Downloads</a>
+  <a href="about.html" class="mobile-link" data-page="about.html">About</a>
   <a href="contact.html" class="btn btn-primary btn-lg mobile-nav-cta">Contact Us</a>
 </div>
+<!-- SHARED NAVIGATION END -->
 
 
 <!-- PAGE HERO -->
-<header class="page-hero">
+<header class="page-hero page-hero--main">
   <div class="container">
     <span class="label">For Clinicians &amp; Distributors</span>
-    <h1>Tapered Implant System</h1>
+    <h1>Biodenta Implant System</h1>
     <p>A complete implant ecosystem designed for predictable outcomes — from surgical placement through final restoration. Swiss precision at every step.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;">
-      <a href="find-distributor.html" class="btn btn-white btn-lg">Find a Distributor</a>
-      <a href="contact.html" class="btn btn-lg" style="border:2px solid rgba(255,255,255,0.35);color:white;">Request Information</a>
-    </div>
   </div>
 </header>
 
@@ -80,11 +97,11 @@
 <div style="background:var(--color-surface);border-bottom:1px solid var(--color-border);position:sticky;top:var(--nav-height);z-index:100;">
   <div class="container">
     <div style="display:flex;gap:0;overflow-x:auto;">
-      <a href="#implants" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Implants</a>
-      <a href="#prosthetic" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Prosthetic Components</a>
-      <a href="#mua" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">MUA Solution</a>
-      <a href="#guided" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Guided Surgery</a>
-      <a href="#instruments" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Surgical Instruments</a>
+      <a href="tapered-implants.html" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Tapered Implants</a>
+      <a href="surgical-instruments.html" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Surgical Instruments</a>
+      <a href="prosthetic-components.html" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Prosthetic Components</a>
+      <a href="mua-solution.html" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">MUA Solution</a>
+      <a href="guided-surgery.html" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)'" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent'">Guided Surgery</a>
     </div>
   </div>
 </div>
@@ -94,17 +111,18 @@
   <div class="container">
     <div class="implant-features">
       <div>
-        <span class="label">Implants</span>
-        <h2 style="margin-top:12px;">Tapered design. Tight-Fit connection. Swiss precision.</h2>
-        <p style="margin-top:16px;">Biodenta Bone Level Tapered (TP) implants combine a tapered body proven for primary stability with an internal hex + Tight-Fit connection. Three platform sizes (B0 / B1 / B2) support platform switching across the full diameter range.</p>
+        <span class="label">Tapered Implants</span>
+        <h2 class="implant-pillar-heading">Tapered design<br>Tight-Fit connection<br>Swiss precision</h2>
+        <p style="margin-top:16px;">Biodenta Bone Level Tapered (TP) implants combine a tapered body designed for primary stability with an internal hex and Tight-Fit connection.</p>
+        <p style="margin-top:12px;">Three platform sizes (B0 / B1 / B2) support platform switching across the full diameter range.</p>
         <div class="feature-list">
           <div class="feature-item">
             <div class="feature-icon">
               <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2l2 6h6l-5 3.5 2 6L10 14l-5 3.5 2-6L2 8h6z" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
             <div>
-              <h4>Tapered Body (BST Surface)</h4>
-              <p style="font-size:0.875rem;">Progressive thread pitch for controlled insertion torque and immediate primary stability. BST surface promotes rapid osseointegration.</p>
+              <h4>Tapered Body</h4>
+              <p style="font-size:0.875rem;">Progressive thread pitch supports controlled insertion torque and primary stability.</p>
             </div>
           </div>
           <div class="feature-item">
@@ -113,7 +131,7 @@
             </div>
             <div>
               <h4>Internal Hex + Tight-Fit Connection</h4>
-              <p style="font-size:0.875rem;">Hex anti-rotation combined with Tight-Fit cold-welding eliminates micro-gap and micro-movement for long-term crestal bone preservation.</p>
+              <p style="font-size:0.875rem;">An internal hex supports abutment orientation, while the 6° conical Tight-Fit connection is designed to help minimize micromovement at the implant–abutment interface.</p>
             </div>
           </div>
           <div class="feature-item">
@@ -122,13 +140,22 @@
             </div>
             <div>
               <h4>Platform Switching (B0 / B1 / B2)</h4>
-              <p style="font-size:0.875rem;">Three platform diameters (2.3 / 2.7 / 3.1 mm) allow prosthetic flexibility. Ti-6Al-4V ELI material for superior biocompatibility.</p>
+              <p style="font-size:0.875rem;">Three platform diameters (2.3 / 2.7 / 3.1 mm) allow prosthetic flexibility. The implant body is made of Grade 4 pure titanium.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="10" r="7"/><circle cx="7" cy="8" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="11" cy="12" r="1"/></svg>
+            </div>
+            <div>
+              <h4>BST Surface</h4>
+              <p style="font-size:0.875rem;">Its three-dimensional porous structure is designed to support bone integration and long-term implant stability.</p>
             </div>
           </div>
         </div>
       </div>
       <div style="border-radius:var(--radius-xl);overflow:hidden;background:#F5F5F5;display:flex;align-items:center;justify-content:center;padding:40px;">
-        <img src="images/photos/implant-crown.png" alt="Biodenta Tapered Implant with Crown" style="max-height:380px;width:auto;object-fit:contain;">
+        <img src="assets/images/products/tapered-implant-crown.png" alt="Biodenta Tapered Implant with Crown" style="max-height:380px;width:auto;object-fit:contain;">
       </div>
     </div>
 
@@ -178,10 +205,43 @@
             <td><span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:50%;background:#4A90D9;display:inline-block;"></span>B2</span></td>
             <td>3.1 mm</td>
           </tr>
-          <tr style="background:var(--color-bg);"><td colspan="4" style="text-align:center;font-size:0.8125rem;color:var(--color-text-light);font-style:italic;">BST surface treatment · Ti-6Al-4V ELI · 0.5 mm closure screw included · Platform colors follow ISO coding</td></tr>
+          <tr style="background:var(--color-bg);"><td colspan="4" style="text-align:center;font-size:0.8125rem;color:var(--color-text-light);font-style:italic;">BST surface treatment · Grade 4 pure titanium implant body · 0.5 mm closure screw included · Platform colors follow ISO coding</td></tr>
         </tbody>
       </table>
     </div>
+  </div>
+</section>
+
+
+<!-- SURGICAL INSTRUMENTS -->
+<section id="instruments" style="background:var(--color-surface);">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">Surgical Instruments</span>
+      <h2>Complete surgical kit</h2>
+      <p>Designed around the clinician's surgical workflow, from preparation and verification to controlled implant placement.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-body">
+          <h3>Dedicated Drills</h3>
+          <p style="margin-top:10px;">A dedicated drill for each implant diameter supports a clear, size-matched preparation sequence.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>Verification Tools</h3>
+          <p style="margin-top:10px;">Guide Pins, Direction Indicators and Abutment Verifiers provide checkpoints throughout the procedure.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>Flexible Handling</h3>
+          <p style="margin-top:10px;">Choose a handpiece, torque wrench or manual thumb driver to suit the clinical step and working conditions.</p>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:28px;"><a href="surgical-instruments.html" class="btn btn-outline">Explore Surgical Instruments</a></p>
   </div>
 </section>
 
@@ -192,7 +252,7 @@
     <div class="section-header">
       <span class="label">Prosthetic Components</span>
       <h2>Everything you need from impression to delivery</h2>
-      <p>A complete prosthetic portfolio designed around Biodenta's conical connection system.</p>
+      <p>A complete prosthetic portfolio designed around Biodenta's conical connection system. Titanium abutments use Ti-6Al-4V alloy.</p>
     </div>
     <div class="grid-3">
       <div class="card">
@@ -228,18 +288,16 @@
       <div>
         <span class="badge badge-exclusive">Biodenta Implant Exclusive</span>
         <h2 style="color:white;margin-top:12px;">Multi-Use Abutment (MUA) Solution</h2>
-        <p style="color:rgba(255,255,255,0.75);margin-top:12px;">The MUA Solution allows a single abutment to be used across multiple restoration types and visits — reducing component inventory and simplifying the restorative workflow. Available exclusively for Biodenta implants.</p>
+        <p style="color:rgba(255,255,255,0.75);margin-top:12px;">The Biodenta MUA Solution is available for B0, B1 and B2 platforms, with 0°, 18° and 30° angulations and multiple gingival heights. This range accommodates a broad spectrum of clinical cases while reducing component inventory and simplifying restorative workflows. Available exclusively for Biodenta implants.</p>
         <ul style="margin-top:20px;display:flex;flex-direction:column;gap:10px;">
-          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ One abutment, multiple restoration options</li>
-          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ Reduces per-case component cost</li>
-          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ Simplifies inventory management</li>
-          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ Compatible with digital and conventional workflows</li>
-          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ Exclusive to Biodenta implants — a key upgrade incentive</li>
+          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ B0, B1 and B2 platform options</li>
+          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ 0°, 18° and 30° angulations</li>
+          <li style="font-size:0.9rem;color:rgba(255,255,255,0.75);">✓ Multiple gingival heights for varied clinical needs</li>
         </ul>
         <a href="contact.html" class="btn btn-primary" style="margin-top:28px;">Request MUA Information</a>
       </div>
       <div style="border-radius:var(--radius-lg);overflow:hidden;">
-        <img src="images/photos/lab-tech-2.jpg" alt="Dental lab precision work" style="width:100%;height:320px;object-fit:cover;opacity:0.85;">
+        <img src="assets/images/company/lab-precision-work.jpg" alt="Dental lab precision work" style="width:100%;height:320px;object-fit:cover;opacity:0.85;">
       </div>
     </div>
   </div>
@@ -251,25 +309,25 @@
   <div class="container">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
       <div style="border-radius:var(--radius-xl);overflow:hidden;">
-        <img src="images/photos/lab-tech-3.jpg" alt="Precision dental lab workflow" style="width:100%;height:400px;object-fit:cover;">
+        <img src="assets/images/company/lab-workflow.jpg" alt="Precision dental lab workflow" style="width:100%;height:400px;object-fit:cover;">
       </div>
       <div>
         <span class="badge badge-exclusive">Biodenta Implant Exclusive</span>
         <h2 style="margin-top:12px;">Guided Surgery System</h2>
-        <p style="margin-top:16px;">Biodenta's Guided Surgery system enables flapless, minimally invasive implant placement guided by pre-operative CBCT planning. Increases accuracy, reduces chair time, and improves patient experience.</p>
+        <p style="margin-top:16px;">Biodenta's Guided Surgery System combines prosthetically driven planning with a digital surgical guide. Implant position, angulation and depth can be planned from CBCT data before surgery to support precise, efficient placement and a better patient experience.</p>
         <p style="margin-top:12px;font-weight:500;color:var(--color-text-primary);">Available exclusively for Biodenta implants.</p>
         <div class="feature-list" style="margin-top:24px;">
           <div class="feature-item">
             <div class="feature-icon"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M3 10a7 7 0 1014 0A7 7 0 003 10zm7-3v3l2 2" stroke-linecap="round"/></svg></div>
-            <div><h4>CBCT-Based Planning</h4><p style="font-size:0.875rem;">Digital surgical guide fabricated from CBCT scan data. Plan implant position, angulation, and depth before the first incision.</p></div>
+            <div><h4>Prosthetically Driven Planning</h4><p style="font-size:0.875rem;">Restoration-led planning and a guided workflow help clinicians prepare the implant position and carry out surgery efficiently and precisely.</p></div>
           </div>
           <div class="feature-item">
             <div class="feature-icon"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 3v14M3 10h14" stroke-linecap="round" stroke-width="2"/></svg></div>
-            <div><h4>Minimally Invasive Protocol</h4><p style="font-size:0.875rem;">Flapless surgery option reduces healing time and post-operative discomfort. Guided drill sleeves ensure precise execution.</p></div>
+            <div><h4>Digital Surgical Guide</h4><p style="font-size:0.875rem;">A guide made from CBCT-based planning data transfers the intended implant position, angulation and depth to the clinical procedure.</p></div>
           </div>
           <div class="feature-item">
             <div class="feature-icon"><svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M4 12l4 4 8-8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></div>
-            <div><h4>Immediate Loading Compatible</h4><p style="font-size:0.875rem;">Precision placement supports same-day prosthetics in eligible cases, enabling immediate loading protocols.</p></div>
+            <div><h4>Compatible Planning Software</h4><p style="font-size:0.875rem;">Biodenta implant and restorative component libraries are available for exoplan by exocad and Implant Studio by 3Shape, supporting digital surgical planning.</p></div>
           </div>
         </div>
         <a href="contact.html" class="btn btn-outline" style="margin-top:28px;">Request Guided Surgery Info</a>
@@ -279,34 +337,6 @@
 </section>
 
 
-<!-- SURGICAL INSTRUMENTS -->
-<section id="instruments" style="background:var(--color-bg);">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">Surgical Instruments</span>
-      <h2>Complete surgical kit. Swiss-engineered.</h2>
-      <p>Every instrument in the Biodenta surgical kit is designed to work precisely with our Tapered Implant System.</p>
-    </div>
-    <div class="grid-4">
-      <div class="card" style="text-align:center;">
-        <div class="img-placeholder" style="height:120px;">[Drill Kit]</div>
-        <div class="card-body"><h4>Drill Sequence Kit</h4><p style="font-size:0.8125rem;margin-top:6px;">Calibrated drill sequence for predictable osteotomy preparation at each implant diameter.</p></div>
-      </div>
-      <div class="card" style="text-align:center;">
-        <div class="img-placeholder" style="height:120px;">[Drivers]</div>
-        <div class="card-body"><h4>Insertion Drivers</h4><p style="font-size:0.8125rem;margin-top:6px;">Ratchet and torque wrench drivers for controlled implant insertion and abutment torquing.</p></div>
-      </div>
-      <div class="card" style="text-align:center;">
-        <div class="img-placeholder" style="height:120px;">[Torque Wrench]</div>
-        <div class="card-body"><h4>Torque Control Wrench</h4><p style="font-size:0.8125rem;margin-top:6px;">Calibrated mechanical torque wrench for precise abutment screw tightening.</p></div>
-      </div>
-      <div class="card" style="text-align:center;">
-        <div class="img-placeholder" style="height:120px;">[Cassette]</div>
-        <div class="card-body"><h4>Sterilisation Cassette</h4><p style="font-size:0.8125rem;margin-top:6px;">Autoclave-compatible cassette keeping the full surgical kit organised and sterile.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 
 <!-- CTA -->
@@ -323,42 +353,70 @@
 
 
 <!-- FOOTER -->
+<!-- SHARED FOOTER START -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo"><img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img" style="filter:brightness(0) invert(1);height:36px;"></a>
-        <p>Swiss-made CAD/CAM parts and Tapered Implant System. Manufactured to ±19 µm precision for dental labs and clinicians worldwide.</p>
-        <span class="footer-swiss">🇨🇭 Swiss-Made</span>
+        <div class="footer-brand-links" aria-label="Product line shortcuts">
+          <a href="implant-system.html" class="footer-brand-link" aria-label="Biodenta Tapered Implant System">
+            <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="footer-logo">
+          </a>
+          <a href="cadcam-parts.html" class="footer-brand-link footer-dentaswiss-logo" aria-label="DentaSwiss CAD/CAM">
+            <span>Denta</span><strong>Swiss</strong>
+          </a>
+        </div>
+        <p>Total Solution Provider for implant and digital restorative workflows.</p>
+        <span class="footer-swiss">🇨🇭 Swiss Design and Manufacturing for Clinicians and Dental Labs</span>
       </div>
+
       <div class="footer-col">
         <h4>Products</h4>
-        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
-        <a href="cadcam-parts.html#scan-bodies">Scanbody</a>
-        <a href="cadcam-parts.html#ti-bases">Titanium Bases</a>
-        <a href="cadcam-parts.html#analog">Analog</a>
-        <a href="cadcam-parts.html#prefab4">PreFab Blank</a>
         <a href="implant-system.html">Tapered Implant System</a>
-        <a href="#mua">MUA Solution</a>
-        <a href="#guided">Guided Surgery</a>
+        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
+        <a href="mua-solution.html">MUA Solution</a>
+        <a href="guided-surgery.html">Guided Surgery</a>
+        <a href="compatible-systems.html">Compatible Systems</a>
+        <a href="downloads.html">Resources &amp; Downloads</a>
       </div>
+
       <div class="footer-col">
         <h4>Company</h4>
-        <a href="compatible-systems.html">Compatible Systems</a>
         <a href="find-distributor.html">Find a Distributor</a>
         <a href="about.html">About Biodenta</a>
         <a href="contact.html">Contact Us</a>
       </div>
+
       <div class="footer-col">
-        <h4>Global Offices</h4>
-        <div class="footer-contact-item"><strong>APAC</strong><span>Biodenta Corporation Taiwan<br>Tel +886 2 2267 3937</span></div>
-        <div class="footer-contact-item"><strong>EMEA</strong><span>Biodenta Swiss AG, Berneck<br>Tel +41 71 747 11 11</span></div>
-        <div class="footer-contact-item"><strong>AMERICAS</strong><span>Biodenta North America<br>Gaithersburg, MD USA</span></div>
+        <h4>Regional Distribution Hub</h4>
+        <div class="footer-contact-item">
+          <strong>EMEA</strong>
+          <span>Biodenta Swiss AG<br>16 Tramstrasse, Berneck 9400, Switzerland<br>Tel +41 71 747 11 11<br>sales@biodenta.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>AMERICAS</strong>
+          <span>Dentaline LLC<br>500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>Taiwan</strong>
+          <span>Biodenta Corporation<br>Tel +886 2 2267 3937<br>sales@biodenta.com</span>
+        </div>
       </div>
     </div>
   </div>
-  <div class="container"><div class="footer-bottom"><span>© 2026 Biodenta. All rights reserved.</span><div style="display:flex;gap:20px;"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="contact.html">Contact</a></div></div></div>
+
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Biodenta. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
 </footer>
+<!-- SHARED FOOTER END -->
 
 <script src="js/main.js"></script>
 </body>

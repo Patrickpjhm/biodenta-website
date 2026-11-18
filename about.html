@@ -10,53 +10,82 @@
 <body>
 
 <!-- NAVIGATION -->
+<!-- SHARED NAVIGATION START -->
 <nav class="nav" role="navigation" aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo" aria-label="Biodenta Home">
-      <img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img">
+    <a href="index.html" class="nav-logo" aria-label="Biodenta home">
+      <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="nav-logo-img">
     </a>
+
     <ul class="nav-menu" role="list">
       <li class="nav-item">
-        <a href="implant-system.html" class="nav-link" data-page="implant-system.html">Tapered Implant System <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <a href="implant-system.html" class="nav-link" data-nav-group="implant">
+          Biodenta Implant System
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
         <div class="dropdown" role="menu">
-          <a href="implant-system.html#implants" class="dropdown-link">Implants</a>
-          <a href="implant-system.html#prosthetic" class="dropdown-link">Prosthetic Components</a>
-          <a href="implant-system.html#mua" class="dropdown-link">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#guided" class="dropdown-link">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
-          <a href="implant-system.html#instruments" class="dropdown-link">Surgical Instruments</a>
+          <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
+          <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+          <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
         </div>
       </li>
+
       <li class="nav-item">
-        <a href="cadcam-parts.html" class="nav-link" data-page="cadcam-parts.html">Dentaswiss CAD/CAM <svg class="chevron" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <a href="cadcam-parts.html" class="nav-link" data-nav-group="cadcam">
+          Dentaswiss CAD/CAM
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
         <div class="dropdown" role="menu">
-          <a href="cadcam-parts.html#prefab4" class="dropdown-link" role="menuitem">PreFab Blank</a>
-          <a href="cadcam-parts.html#ti-bases" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
-          <a href="cadcam-parts.html#scan-bodies" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
+          <a href="prefab-blank.html" class="dropdown-link" role="menuitem">PreFab Blank</a>
+          <a href="ti-base.html" class="dropdown-link" role="menuitem">Ti Base / Hybrid</a>
+          <a href="scanbody-analog.html" class="dropdown-link" role="menuitem">Scanbody &amp; Analog</a>
           <a href="mua-sleeve.html" class="dropdown-link" role="menuitem">MUA Sleeve</a>
           <a href="compatible-systems.html" class="dropdown-link" role="menuitem">Compatible Systems</a>
         </div>
       </li>
+
       <li class="nav-item"><a href="find-distributor.html" class="nav-link" data-page="find-distributor.html">Find a Distributor</a></li>
-      <li class="nav-item"><a href="about.html" class="nav-link active" data-page="about.html">About</a></li>
+      <li class="nav-item"><a href="downloads.html" class="nav-link" data-page="downloads.html">Resources</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
     </ul>
+
     <a href="contact.html" class="btn btn-primary nav-cta">Contact Us</a>
-    <button class="nav-hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+    <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
-<div class="nav-mobile" role="dialog">
-  <p class="mobile-section-label">Products</p>
-  <a href="implant-system.html" class="mobile-link">Tapered Implant System</a>
-  <a href="cadcam-parts.html" class="mobile-link">Dentaswiss CAD/CAM</a>
-  <p class="mobile-section-label">Resources</p>
-  <a href="compatible-systems.html" class="mobile-link">Compatible Systems</a>
-  <a href="find-distributor.html" class="mobile-link">Find a Distributor</a>
-  <a href="about.html" class="mobile-link active">About</a>
+
+<div class="nav-mobile" role="dialog" aria-label="Mobile navigation">
+  <p class="mobile-section-label">Biodenta Implant System</p>
+  <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
+  <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
+  <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solution <span class="badge badge-exclusive">Exclusive</span></a>
+  <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">Exclusive</span></a>
+
+  <p class="mobile-section-label">Dentaswiss CAD/CAM</p>
+  <a href="cadcam-parts.html" class="mobile-link" data-nav-group="cadcam">CAD/CAM Overview</a>
+  <a href="prefab-blank.html" class="mobile-link mobile-link-child">PreFab Blank</a>
+  <a href="ti-base.html" class="mobile-link mobile-link-child">Ti Base / Hybrid</a>
+  <a href="scanbody-analog.html" class="mobile-link mobile-link-child">Scanbody &amp; Analog</a>
+  <a href="mua-sleeve.html" class="mobile-link mobile-link-child">MUA Sleeve</a>
+  <a href="compatible-systems.html" class="mobile-link mobile-link-child">Compatible Systems</a>
+
+  <p class="mobile-section-label">Company</p>
+  <a href="find-distributor.html" class="mobile-link" data-page="find-distributor.html">Find a Distributor</a>
+  <a href="downloads.html" class="mobile-link" data-page="downloads.html">Resources &amp; Downloads</a>
+  <a href="about.html" class="mobile-link" data-page="about.html">About</a>
   <a href="contact.html" class="btn btn-primary btn-lg mobile-nav-cta">Contact Us</a>
 </div>
+<!-- SHARED NAVIGATION END -->
 
 
 <!-- PAGE HERO -->
-<header class="page-hero">
+<header class="page-hero page-hero--main">
   <div class="container">
     <span class="label">Our Story</span>
     <h1>Precision. From Switzerland to the World.</h1>
@@ -72,41 +101,113 @@
       <div>
         <span class="label">Who We Are</span>
         <h2 style="margin-top:12px;">Swiss manufacturing. Global reach. Focused on precision.</h2>
-        <p style="margin-top:16px;">Biodenta was founded on a straightforward principle: dental labs and clinicians deserve components manufactured to the same exacting standards as the finest Swiss instruments — without the compromises that come from mass-market production.</p>
-        <p style="margin-top:12px;">We manufacture our CAD/CAM parts and implant components in Switzerland to tolerances of ±19 µm — a level of precision independently validated by university research. This isn't a marketing claim; it's our production specification.</p>
-        <p style="margin-top:12px;">Our APAC headquarters in New Taipei City, Taiwan puts us close to the most active and innovation-driven dental markets in Asia, while our Swiss base in Berneck keeps manufacturing quality and R&D under direct control.</p>
+        <p style="margin-top:16px;">Biodenta's Total Solution Provider approach connects two product groups: Dental Implant Systems (DIS) and Digital Dentistry Systems (DDS). Today, our website focuses on the Biodenta Tapered Implant System for clinicians and DentaSwiss CAD/CAM components for dental laboratories.</p>
+        <p style="margin-top:12px;">We work with dental professionals and technical specialists to connect implant placement, restorative components, and digital laboratory workflows. Swiss design and manufacturing remain central to our approach.</p>
+        <h3 style="margin-top:24px;">Swiss Design and Manufacturing</h3>
+        <p style="margin-top:12px;">Our Berneck facility in the canton of St. Gallen, Switzerland, draws on the region's precision-engineering tradition. Product-specific manufacturing controls, quality checks, and material traceability guide the components we make.</p>
+        <p style="margin-top:12px;">Regulatory documentation, including FDA 510(k) support where applicable, complements our manufacturing and quality processes.</p>
+        <p style="margin-top:12px;">Our regional distribution contacts in Switzerland, the Americas, and Taiwan help clinicians and dental laboratories find the right product information and local support.</p>
 
-        <div class="about-stats">
-          <div class="about-stat">
-            <div class="num">±19 µm</div>
-            <div style="font-size:0.875rem;font-weight:600;margin-top:4px;">Milling Precision</div>
-          </div>
-          <div class="about-stat">
-            <div class="num">🇨🇭</div>
-            <div style="font-size:0.875rem;font-weight:600;margin-top:4px;">Swiss-Made</div>
-          </div>
-          <div class="about-stat">
-            <div class="num">3</div>
-            <div style="font-size:0.875rem;font-weight:600;margin-top:4px;">Global Regions</div>
-          </div>
-          <div class="about-stat">
-            <div class="num">FDA</div>
-            <div style="font-size:0.875rem;font-weight:600;margin-top:4px;">510(k) Support</div>
-          </div>
-        </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:12px;">
         <div style="border-radius:var(--radius-xl);overflow:hidden;flex:1;">
-          <img src="images/photos/office-1.jpg" alt="Biodenta Swiss office in Berneck" style="width:100%;height:280px;object-fit:cover;">
+          <img src="assets/images/company/swiss-office.jpg" alt="Biodenta Swiss office in Berneck" style="width:100%;height:280px;object-fit:cover;">
         </div>
         <div style="border-radius:var(--radius-xl);overflow:hidden;">
-          <img src="images/photos/manufacturing.jpg" alt="Swiss precision manufacturing" style="width:100%;height:180px;object-fit:cover;">
+          <img src="assets/images/company/swiss-manufacturing.jpg" alt="Swiss precision manufacturing" style="width:100%;height:180px;object-fit:cover;">
         </div>
       </div>
     </div>
   </div>
 </section>
 
+
+<!-- CERTIFICATIONS -->
+<section style="background:var(--color-surface);">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">Regulatory</span>
+      <h2>Global Certifications</h2>
+      <p>Biodenta products are approved and registered in major markets worldwide.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:8px;">
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px 32px;text-align:center;min-width:140px;">
+        <div style="font-size:1.5rem;font-weight:800;color:var(--color-brand);">ISO</div>
+        <div style="font-size:0.8125rem;color:var(--color-text-muted);margin-top:4px;">Quality Management</div>
+      </div>
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px 32px;text-align:center;min-width:140px;">
+        <div style="font-size:1.5rem;font-weight:800;color:var(--color-brand);">CE</div>
+        <div style="font-size:0.8125rem;color:var(--color-text-muted);margin-top:4px;">European Conformity</div>
+      </div>
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px 32px;text-align:center;min-width:140px;">
+        <div style="font-size:1.5rem;font-weight:800;color:var(--color-brand);">FDA</div>
+        <div style="font-size:0.8125rem;color:var(--color-text-muted);margin-top:4px;">510(k) — USA</div>
+      </div>
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px 32px;text-align:center;min-width:140px;">
+        <div style="font-size:1.5rem;font-weight:800;color:var(--color-brand);">NMPA</div>
+        <div style="font-size:0.8125rem;color:var(--color-text-muted);margin-top:4px;">China (CFDA)</div>
+      </div>
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px 32px;text-align:center;min-width:140px;">
+        <div style="font-size:1.5rem;font-weight:800;color:var(--color-brand);">TFDA</div>
+        <div style="font-size:0.8125rem;color:var(--color-text-muted);margin-top:4px;">Taiwan</div>
+      </div>
+      <div style="background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px 32px;text-align:center;min-width:140px;">
+        <div style="font-size:1.5rem;font-weight:800;color:var(--color-brand);">Turkey</div>
+        <div style="font-size:0.8125rem;color:var(--color-text-muted);margin-top:4px;">Ministry of Health</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCIENTIFIC ADVISORY BOARD -->
+<section style="background:var(--color-bg);">
+  <div class="container">
+    <div class="section-header">
+      <span class="label">Scientific Advisory Board</span>
+      <h2>International Clinical Experts</h2>
+      <p>Biodenta works with leading implantology researchers from top universities worldwide to validate product design and clinical protocols.</p>
+    </div>
+    <div class="grid-3" style="margin-top:8px;">
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <div style="font-weight:700;font-size:1rem;">Dr. John Sorensen</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">University of Washington</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">Co-author of PreFAB-4 precision validation study (milling accuracy −13 µm to +19 µm)</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <div style="font-weight:700;font-size:1rem;">Dr. Vincent Prestipino</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">New York University</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">Clinical advisor, prosthetic solutions and aesthetic restoration</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <div style="font-weight:700;font-size:1rem;">Dr. Dennis Tarnow</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">Columbia University</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">Digital dentistry advocate; clinical advisor for implant workflow integration</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <div style="font-weight:700;font-size:1rem;">Dr. URS Brodbeck</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">University of Zurich</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">Implant connection and prosthetic component research</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <div style="font-weight:700;font-size:1rem;">Prof. Michael Yeh</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">University of Washington</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">Clinical validation and biomechanical testing</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+        <div style="font-weight:700;font-size:1rem;">Prof. Kuo-Yang Liao</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">Loma Linda University</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">APAC clinical research and implant case documentation</div>
+      </div>
+    </div>
+    <div style="margin-top:24px;max-width:560px;margin-inline:auto;">
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;text-align:center;">
+        <div style="font-weight:700;font-size:1rem;">Prof. Holger Zipprich</div>
+        <div style="color:var(--color-brand);font-size:0.8125rem;font-weight:600;margin-top:4px;">Goethe University Frankfurt</div>
+        <div style="color:var(--color-text-muted);font-size:0.8125rem;margin-top:8px;">Validated Biodenta Tight-Fit connection: 0 µm microgap at 200 N / 30° load — superior to Nobel Biocare, Straumann, and Astra Tech in University Frankfurt study (Implantologie, Nr. 15/2007)</div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- VALUES -->
 <section style="background:var(--color-surface);">
@@ -119,7 +220,7 @@
       <div style="padding:32px;background:var(--color-bg);border-radius:var(--radius-lg);border:1px solid var(--color-border);">
         <div style="width:48px;height:48px;background:var(--color-brand-light);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.375rem;margin-bottom:16px;">🎯</div>
         <h4>Precision as Standard</h4>
-        <p style="font-size:0.875rem;margin-top:8px;">We manufacture to ±19 µm because dental restorations don't leave room for error. Every component we produce is held to the same tolerance — not as an option, but as our baseline.</p>
+        <p style="font-size:0.875rem;margin-top:8px;">Precision requirements vary by product. We apply component-specific specifications, manufacturing controls, and quality checks throughout production.</p>
       </div>
       <div style="padding:32px;background:var(--color-bg);border-radius:var(--radius-lg);border:1px solid var(--color-border);">
         <div style="width:48px;height:48px;background:var(--color-brand-light);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.375rem;margin-bottom:16px;">🔓</div>
@@ -136,94 +237,71 @@
 </section>
 
 
-<!-- SWISS MADE -->
-<section style="background:#1A1A1A;padding-block:80px;position:relative;overflow:hidden;">
-  <div style="position:absolute;inset:0;background-image:url('images/photos/manufacturing.jpg');background-size:cover;background-position:center;opacity:0.18;"></div>
-  <div class="container" style="position:relative;z-index:1;">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
-      <div>
-        <span style="font-size:3rem;">🇨🇭</span>
-        <h2 style="color:white;margin-top:16px;">Made in Switzerland. Why it matters.</h2>
-        <p style="color:rgba(255,255,255,0.75);margin-top:16px;">"Swiss-made" in dental manufacturing isn't just a label — it reflects a tradition of precision engineering, tight quality control, and materials traceability that medical device markets worldwide recognise and trust.</p>
-        <p style="color:rgba(255,255,255,0.75);margin-top:12px;">Our Berneck facility in Switzerland is where every Biodenta CAD/CAM component is manufactured. Proximity to Switzerland's precision instrument industry means access to the best tooling, the tightest tolerances, and a culture of engineering excellence that is difficult to replicate elsewhere.</p>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:16px;">
-        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:var(--radius-lg);padding:24px;">
-          <div style="font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-brand);margin-bottom:8px;">Manufacturing Location</div>
-          <div style="color:white;font-weight:600;">Berneck, Switzerland</div>
-          <div style="color:rgba(255,255,255,0.6);font-size:0.875rem;margin-top:4px;">St. Gallen Canton — Switzerland's precision engineering hub</div>
-        </div>
-        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:var(--radius-lg);padding:24px;">
-          <div style="font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-brand);margin-bottom:8px;">Precision Specification</div>
-          <div style="color:white;font-weight:600;">±19 µm tolerance</div>
-          <div style="color:rgba(255,255,255,0.6);font-size:0.875rem;margin-top:4px;">University-validated across component production runs</div>
-        </div>
-        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:var(--radius-lg);padding:24px;">
-          <div style="font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-brand);margin-bottom:8px;">Regulatory</div>
-          <div style="color:white;font-weight:600;">FDA 510(k) Documentation</div>
-          <div style="color:rgba(255,255,255,0.6);font-size:0.875rem;margin-top:4px;">Class II medical device documentation support available</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- LOCATIONS -->
-<section style="background:var(--color-bg);">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">Global Presence</span>
-      <h2>Three offices. One team.</h2>
-    </div>
-    <div class="region-grid">
-      <div class="region-card">
-        <div class="region-label">APAC Headquarters</div>
-        <h3>New Taipei City, Taiwan</h3>
-        <div class="region-detail">Biodenta Corporation Taiwan<br>1F., No.23, Danuan Rd., Tucheng Dist.,<br>New Taipei City 236, Taiwan</div>
-        <div class="region-contact">
-          <a href="tel:+886222673937"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M3 2h3l1.5 3.5-1.5 1a8 8 0 004 4l1-1.5L14.5 10v3A1.5 1.5 0 0113 14.5C6.6 14.5 1.5 9.4 1.5 3A1.5 1.5 0 013 1.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>+886 2 2267 3937</a>
-          <a href="mailto:info@biodenta.com"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="3" width="14" height="10" rx="1.5"/><path d="M1 4l7 5 7-5" stroke-linecap="round"/></svg>info@biodenta.com</a>
-        </div>
-      </div>
-      <div class="region-card" style="border-color:var(--color-brand);">
-        <div class="region-label">Swiss Manufacturing</div>
-        <h3>Berneck, Switzerland</h3>
-        <div class="region-detail">Biodenta Swiss AG<br>Tramstrasse 16,<br>9442 Berneck, Switzerland</div>
-        <div class="region-contact">
-          <a href="tel:+41717471111"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M3 2h3l1.5 3.5-1.5 1a8 8 0 004 4l1-1.5L14.5 10v3A1.5 1.5 0 0113 14.5C6.6 14.5 1.5 9.4 1.5 3A1.5 1.5 0 013 1.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>+41 71 747 11 11</a>
-          <a href="mailto:info@biodenta.com"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="3" width="14" height="10" rx="1.5"/><path d="M1 4l7 5 7-5" stroke-linecap="round"/></svg>info@biodenta.com</a>
-        </div>
-      </div>
-      <div class="region-card">
-        <div class="region-label">Americas</div>
-        <h3>Gaithersburg, MD USA</h3>
-        <div class="region-detail">Biodenta North America<br>P.O. Box 3524,<br>Gaithersburg, MD 20885 USA</div>
-        <div class="region-contact">
-          <a href="mailto:info@biodenta.com"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="3" width="14" height="10" rx="1.5"/><path d="M1 4l7 5 7-5" stroke-linecap="round"/></svg>info@biodenta.com</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
 <!-- FOOTER -->
+<!-- SHARED FOOTER START -->
 <footer class="footer" role="contentinfo">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="nav-logo"><img src="images/logo-small.jpg" alt="biodenta®" class="nav-logo-img" style="filter:brightness(0) invert(1);height:36px;"></a>
-        <p>Swiss-made CAD/CAM parts and Tapered Implant System. ±19 µm precision for labs and clinicians worldwide.</p>
-        <span class="footer-swiss">🇨🇭 Swiss-Made</span>
+        <div class="footer-brand-links" aria-label="Product line shortcuts">
+          <a href="implant-system.html" class="footer-brand-link" aria-label="Biodenta Tapered Implant System">
+            <img src="assets/images/brand/biodenta-logo.jpg" alt="Biodenta" class="footer-logo">
+          </a>
+          <a href="cadcam-parts.html" class="footer-brand-link footer-dentaswiss-logo" aria-label="DentaSwiss CAD/CAM">
+            <span>Denta</span><strong>Swiss</strong>
+          </a>
+        </div>
+        <p>Total Solution Provider for implant and digital restorative workflows.</p>
+        <span class="footer-swiss">🇨🇭 Swiss Design and Manufacturing for Clinicians and Dental Labs</span>
       </div>
-      <div class="footer-col"><h4>Products</h4><a href="cadcam-parts.html">Dentaswiss CAD/CAM</a><a href="cadcam-parts.html#scan-bodies">Scanbody</a><a href="cadcam-parts.html#ti-bases">Titanium Bases</a><a href="cadcam-parts.html#analog">Analog</a><a href="cadcam-parts.html#prefab4">PreFab Blank</a><a href="implant-system.html">Tapered Implant System</a></div>
-      <div class="footer-col"><h4>Company</h4><a href="compatible-systems.html">Compatible Systems</a><a href="find-distributor.html">Find a Distributor</a><a href="about.html">About Biodenta</a><a href="contact.html">Contact Us</a></div>
-      <div class="footer-col"><h4>Global Offices</h4><div class="footer-contact-item"><strong>APAC</strong><span>Biodenta Corporation Taiwan<br>Tel +886 2 2267 3937</span></div><div class="footer-contact-item"><strong>EMEA</strong><span>Biodenta Swiss AG, Berneck<br>Tel +41 71 747 11 11</span></div><div class="footer-contact-item"><strong>AMERICAS</strong><span>Biodenta North America<br>Gaithersburg, MD USA</span></div></div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="implant-system.html">Tapered Implant System</a>
+        <a href="cadcam-parts.html">Dentaswiss CAD/CAM</a>
+        <a href="mua-solution.html">MUA Solution</a>
+        <a href="guided-surgery.html">Guided Surgery</a>
+        <a href="compatible-systems.html">Compatible Systems</a>
+        <a href="downloads.html">Resources &amp; Downloads</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="find-distributor.html">Find a Distributor</a>
+        <a href="about.html">About Biodenta</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Regional Distribution Hub</h4>
+        <div class="footer-contact-item">
+          <strong>EMEA</strong>
+          <span>Biodenta Swiss AG<br>16 Tramstrasse, Berneck 9400, Switzerland<br>Tel +41 71 747 11 11<br>sales@biodenta.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>AMERICAS</strong>
+          <span>Dentaline LLC<br>500 4th Ave Apt. 2C, Brooklyn, NY 11201, USA<br>Tel +1 332 203 2744<br>support@dentaline.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <strong>Taiwan</strong>
+          <span>Biodenta Corporation<br>Tel +886 2 2267 3937<br>sales@biodenta.com</span>
+        </div>
+      </div>
     </div>
   </div>
-  <div class="container"><div class="footer-bottom"><span>© 2026 Biodenta. All rights reserved.</span><div style="display:flex;gap:20px;"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="contact.html">Contact</a></div></div></div>
+
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2026 Biodenta. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
 </footer>
+<!-- SHARED FOOTER END -->
 
 <script src="js/main.js"></script>
 </body>
