@@ -103,6 +103,48 @@ section { padding-block: 80px; }
 .section-header .content-list--choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; max-width: 760px; }
 .section-header .content-list--choices li { display: flex; align-items: center; justify-content: center; min-height: 72px; margin-top: 0; padding: 12px 16px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); text-align: center; }
 
+/* Healing abutment platform and size reference */
+.healing-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; margin-top: 40px; align-items: start; }
+.healing-platforms { display: grid; gap: 12px; }
+.healing-platform-card { padding: 18px 20px; background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-brand); border-radius: var(--radius-md); }
+.healing-platform-card h3 { font-size: 1rem; line-height: 1.4; }
+.healing-platform-card h3 span { font-weight: 500; color: var(--color-text-muted); }
+.healing-platform-card-header { display: flex; align-items: center; gap: 14px; }
+.healing-platform-card-header img { width: 58px; height: 72px; object-fit: contain; flex: none; }
+.healing-platform-card-header small { display: block; margin-top: 3px; font-size: 0.75rem; color: var(--color-text-muted); }
+.healing-platform-sizes { margin-top: 12px; }
+.healing-platform-sizes > div { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 10px; padding: 6px 0; border-top: 1px solid var(--color-border); font-size: 0.875rem; }
+.healing-platform-sizes dt { font-weight: 700; color: var(--color-text-primary); }
+.healing-platform-sizes dd { color: var(--color-text-muted); }
+
+/* REF-matched product imagery */
+.product-figure { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-width: 0; padding: 18px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-xl); text-align: center; }
+.product-figure img { display: block; width: 100%; height: 250px; object-fit: contain; }
+.product-figure figcaption { color: var(--color-text-muted); font-size: 0.75rem; line-height: 1.4; }
+.product-figure--card { height: 180px; padding: 10px; border: 0; border-bottom: 1px solid var(--color-border); border-radius: 0; }
+.product-figure--card img { height: 130px; }
+.product-figure--card + h4 { margin-top: 16px; }
+.product-figure--large { min-height: 320px; }
+.product-figure--large img { height: 260px; }
+.product-figure--showcase { max-width: 420px; margin: 30px auto 0; }
+.section-header.section-header--with-product { margin-bottom: 0; }
+.product-figure--dark { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); }
+.product-figure--dark figcaption { color: rgba(255,255,255,0.72); }
+.platform-switch-image { display: block; width: 100%; height: 180px; object-fit: contain; background: var(--color-bg); border-radius: var(--radius-md); }
+.instrument-card-image { display: block; width: 100%; height: 140px; margin-bottom: 16px; object-fit: contain; background: var(--color-bg); border-radius: var(--radius-md); }
+.removal-tool-image { display: block; width: min(100%, 160px); max-height: 220px; margin: 20px auto 0; object-fit: contain; }
+.implant-overview-card-image { display: block; width: 100%; height: 150px; margin-bottom: 18px; object-fit: contain; }
+.coming-soon { font-size: 0.55em; font-weight: 500; white-space: nowrap; }
+.guided-surgery-figure { overflow: hidden; border-radius: var(--radius-xl); background: #E8E8E8; }
+.guided-surgery-figure img { width: 100%; height: auto; object-fit: contain; }
+.guided-surgery-figure--detail { max-width: 640px; margin: 32px auto 0; }
+
+/* Tapered implant design feature illustrations */
+.design-feature-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 20px 24px 28px; }
+.design-feature-image { display: flex; align-items: center; justify-content: center; height: 172px; margin-bottom: 20px; overflow: hidden; background: var(--color-bg); border-radius: var(--radius-md); }
+.design-feature-image img { width: 100%; height: 100%; object-fit: contain; }
+.design-feature-image--photo img { object-fit: cover; }
+
 /* ── Buttons ── */
 .btn {
   display: inline-flex;
@@ -352,7 +394,7 @@ section { padding-block: 80px; }
   position: absolute;
   top: 100%;
   left: 0;
-  min-width: 240px;
+  min-width: 300px;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
@@ -384,6 +426,7 @@ section { padding-block: 80px; }
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   padding: 10px 14px;
   font-size: 0.875rem;
   font-weight: 500;
@@ -393,7 +436,7 @@ section { padding-block: 80px; }
 }
 .dropdown-link:hover,
 .dropdown-link.active { background: var(--color-brand-light); color: var(--color-brand-dark); }
-.dropdown-link .badge { font-size: 0.65rem; padding: 2px 8px; }
+.dropdown-link .badge { flex-shrink: 0; white-space: nowrap; font-size: 0.65rem; padding: 2px 8px; }
 
 /* Nav CTA */
 .nav-cta { margin-left: auto; }
@@ -455,7 +498,7 @@ section { padding-block: 80px; }
 .mobile-link:hover { color: var(--color-brand); }
 .mobile-link-child { padding-left: 18px; font-size: 0.875rem; }
 .mobile-link.active { color: var(--color-brand-dark); font-weight: 700; }
-.mobile-link .badge { font-size: 0.65rem; }
+.mobile-link .badge { flex-shrink: 0; white-space: nowrap; font-size: 0.65rem; }
 .mobile-nav-cta { margin-top: 20px; display: block; text-align: center; width: 100%; }
 
 /* ======================================================
@@ -543,24 +586,6 @@ section { padding-block: 80px; }
   transition: var(--transition);
 }
 .footer-col a:hover { color: var(--color-brand); }
-
-.footer-contact-item {
-  margin-bottom: 20px;
-}
-.footer-contact-item strong {
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--color-brand);
-  margin-bottom: 4px;
-}
-.footer-contact-item span {
-  font-size: 0.8125rem;
-  color: rgba(255,255,255,0.6);
-  line-height: 1.6;
-}
 
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.08);
@@ -1045,6 +1070,7 @@ section { padding-block: 80px; }
    ====================================================== */
 @media (max-width: 1024px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
+  .region-grid { grid-template-columns: repeat(2, 1fr); }
   .grid-4, .workflow-steps { grid-template-columns: repeat(2, 1fr); }
   .workflow-step::after { display: none; }
 }
@@ -1074,6 +1100,7 @@ section { padding-block: 80px; }
   .trust-item:last-child { border-bottom: none; }
 
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .healing-layout { grid-template-columns: 1fr; }
   .downloads-heading, .downloads-help .container { align-items: flex-start; flex-direction: column; }
   .downloads-grid { grid-template-columns: 1fr; }
   .product-grid { grid-template-columns: 1fr; }

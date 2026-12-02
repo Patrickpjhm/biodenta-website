@@ -39,6 +39,7 @@ assets/downloads/   Approved PDFs linked from downloads.html
 incoming-downloads/ Local staging area for PDF review; ignored by Git
 
 components/      Shared navigation and footer source files
+assets/images/products/refs/  Selected REF-matched product images and source map
 data/            Structured public product and compatibility data
 scripts/         Build and validation scripts
 Reference/       Internal source material; ignored and never deployed

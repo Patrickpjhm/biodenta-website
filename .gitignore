@@ -19,6 +19,8 @@ biodenta-sitemap.xlsx
 
 # Raw/source image libraries. Only assets/images is deployable.
 /images/
+/Product image - 20260902/
+/Product image 2026/
 
 # Local helper scripts
 serve.py
