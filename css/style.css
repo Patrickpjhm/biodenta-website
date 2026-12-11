@@ -126,6 +126,9 @@ section { padding-block: 80px; }
 .product-figure--card + h4 { margin-top: 16px; }
 .product-figure--large { min-height: 320px; }
 .product-figure--large img { height: 260px; }
+.product-image-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; min-width: 0; }
+.product-image-pair .product-figure { min-height: 280px; padding: 12px; }
+.product-image-pair .product-figure img { height: 220px; }
 .product-figure--showcase { max-width: 420px; margin: 30px auto 0; }
 .section-header.section-header--with-product { margin-bottom: 0; }
 .product-figure--dark { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); }
@@ -584,6 +587,7 @@ section { padding-block: 80px; }
   transition: var(--transition);
 }
 .footer-col a:hover { color: var(--color-brand); }
+.footer-col .footer-distributor-link { color: rgba(255,255,255,0.85); font-weight: 600; margin-top: 8px; }
 
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.08);
@@ -676,7 +680,7 @@ section { padding-block: 80px; }
   background: rgba(26,26,26,0.72);
   backdrop-filter: blur(8px);
 }
-.hero-path-dentist { border-top: 3px solid var(--color-brand); }
+.hero-path-implant { border-top: 3px solid var(--color-brand); }
 .hero-path-label {
   color: var(--color-brand);
   font-size: 0.75rem;
@@ -972,6 +976,8 @@ section { padding-block: 80px; }
 /* ======================================================
    Compatible Systems Page
    ====================================================== */
+.compat-featured { max-width: 560px; margin-bottom: 28px; }
+.compat-brand-intro { margin: 0 0 20px; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-primary); }
 .compat-brand-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
