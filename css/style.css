@@ -996,6 +996,34 @@ section { padding-block: 80px; }
 .compat-brand-card.full-support { border-color: var(--color-brand); background: var(--color-brand-light); }
 .compat-brand-card.full-support .compat-brand-name { color: var(--color-brand-dark); }
 
+.compatibility-notice {
+  margin-bottom: 28px;
+  padding: 24px 28px;
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-brand);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  scroll-margin-top: calc(var(--nav-height) + 24px);
+}
+.compatibility-notice h3 { font-size: 1rem; margin-bottom: 10px; }
+.compatibility-notice p { font-size: 0.875rem; line-height: 1.65; color: var(--color-text-muted); }
+.compatibility-notice p + p { margin-top: 10px; }
+.compatibility-note-inline {
+  margin-top: 18px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+.compatibility-note-inline a { color: var(--color-gray); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.compatibility-note-inline a:hover { color: var(--color-brand-dark); }
+
+.technical-resources { background: var(--color-bg); padding-block: 56px; }
+.technical-resources-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.technical-resource-link { display: block; padding: 22px; border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); color: var(--color-text-primary); transition: var(--transition); }
+.technical-resource-link:hover { border-color: var(--color-brand); box-shadow: var(--shadow-sm); }
+.technical-resource-link strong { display: block; font-size: 1rem; }
+.technical-resource-link span { display: block; margin-top: 6px; font-size: 0.8125rem; color: var(--color-text-muted); }
+
 /* ======================================================
    Find a Distributor Page
    ====================================================== */
@@ -1119,6 +1147,7 @@ section { padding-block: 80px; }
   .implant-features { grid-template-columns: 1fr; }
   .exclusive-banner { grid-template-columns: 1fr; padding: 32px 24px; }
   .compat-brand-grid { grid-template-columns: 1fr 1fr; }
+  .technical-resources-grid { grid-template-columns: 1fr; }
   .region-grid { grid-template-columns: 1fr; }
   .about-story { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
