@@ -51,6 +51,8 @@ internal/        Internal review documents; ignored and never deployed
 - `biodenta-content.xlsx` and `biodenta-sitemap.xlsx` are internal working files and are not published.
 - Technical, regulatory and clinical claims must be reviewed in `internal/claims-review.csv` before publication.
 - Compatibility and availability must be confirmed against the current product catalog.
+- Third-party names identify compatible systems only. Product pages should link to the compatibility and trademark notice on `compatible-systems.html`; verify exact system, connection, platform and product REF before adding a compatibility claim.
+- Add product-specific technical documents through `downloads.html` when approved files are available; keep contextual links on the relevant product page.
 - Only files under `assets/` should be referenced by public HTML pages.
 
 ## Public downloads
