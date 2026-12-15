@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MUA Solution — biodenta</title>
-  <link rel="stylesheet" href="css/style.css?v=20261214" />
+  <link rel="stylesheet" href="css/style.css?v=20261215-size" />
 </head>
 <body>
 
@@ -25,7 +25,7 @@
         <div class="dropdown" role="menu">
           <a href="tapered-implants.html" class="dropdown-link" role="menuitem">Tapered Implants</a>
           <a href="surgical-instruments.html" class="dropdown-link" role="menuitem">Surgical Instruments</a>
-          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Prosthetic Components</a>
+          <a href="prosthetic-components.html" class="dropdown-link" role="menuitem">Restorative Options</a>
           <a href="mua-solution.html" class="dropdown-link" role="menuitem">MUA Solutions <span class="badge badge-exclusive">For biodenta Implants</span></a>
           <a href="guided-surgery.html" class="dropdown-link" role="menuitem">Guided Surgery <span class="badge badge-exclusive">For biodenta Implants</span></a>
         </div>
@@ -62,7 +62,7 @@
   <a href="implant-system.html" class="mobile-link" data-nav-group="implant">System Overview</a>
   <a href="tapered-implants.html" class="mobile-link mobile-link-child">Tapered Implants</a>
   <a href="surgical-instruments.html" class="mobile-link mobile-link-child">Surgical Instruments</a>
-  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Prosthetic Components</a>
+  <a href="prosthetic-components.html" class="mobile-link mobile-link-child">Restorative Options</a>
   <a href="mua-solution.html" class="mobile-link mobile-link-child">MUA Solutions <span class="badge badge-exclusive">For biodenta Implants</span></a>
   <a href="guided-surgery.html" class="mobile-link mobile-link-child">Guided Surgery <span class="badge badge-exclusive">For biodenta Implants</span></a>
 
@@ -90,7 +90,7 @@
 </header>
 
 <!-- SUB-NAV -->
-<div style="background:var(--color-surface);border-bottom:1px solid var(--color-border);position:sticky;top:var(--nav-height);z-index:100;">
+<div class="section-subnav" style="background:var(--color-surface);border-bottom:1px solid var(--color-border);position:sticky;top:var(--nav-height);z-index:100;">
   <div class="container">
     <div style="display:flex;gap:0;overflow-x:auto;">
       <a href="#design" style="padding:16px 20px;font-size:0.875rem;font-weight:500;color:var(--color-text-muted);white-space:nowrap;border-bottom:2px solid transparent;transition:var(--transition);" onmouseover="this.style.color='var(--color-brand)';this.style.borderColor='var(--color-brand)';" onmouseout="this.style.color='var(--color-text-muted)';this.style.borderColor='transparent';">Design</a>
@@ -106,7 +106,28 @@
       <span class="label">Multi-Use Abutment</span>
       <h2>MUA Design</h2>
       <p>The Multi-Use Abutment (MUA) line is available now. The newly designed MUAmax line is expected to launch in 2027, subject to FDA 510(k) clearance. Both lines are intended to support screw-retained full-arch fixed restorations and overdenture cases, with a choice of configurations for each platform.</p>
-      <figure class="product-figure product-figure--showcase"><img src="assets/images/products/refs/AB-B230MH4N.png" alt="Biodenta B2 angled multi-use abutment" loading="lazy"></figure>
+    </div>
+    <div class="mua-line-grid">
+      <article class="mua-line-card">
+        <div class="mua-line-visual mua-line-visual--current" aria-label="Multi-Use Abutment products">
+          <figure class="mua-line-product"><img src="assets/images/products/refs/AB-B100MH4N.png" alt="Biodenta straight Multi-Use Abutment" loading="lazy"><figcaption>Straight</figcaption></figure>
+          <figure class="mua-line-product"><img src="assets/images/products/refs/AB-B230MH5N.png" alt="Biodenta angled Multi-Use Abutment" loading="lazy"><figcaption>Angled</figcaption></figure>
+          <figure class="mua-line-product mua-line-product--screw"><img src="assets/images/products/refs/SC-BMUABSCW.png" alt="Biodenta MUA bridge screw" loading="lazy"><figcaption>Bridge screw</figcaption></figure>
+        </div>
+        <div class="mua-line-copy">
+          <span class="label">Available now</span>
+          <h3>Multi-Use Abutment Line</h3>
+          <p>The current MUA line connects to biodenta implants and supports screw-retained restorative workflows.</p>
+        </div>
+      </article>
+      <article class="mua-line-card mua-line-card--future">
+        <div class="mua-line-visual mua-line-visual--future"><img src="assets/images/products/refs/AB-B230MH4N.png" alt="" aria-hidden="true" loading="lazy"></div>
+        <div class="mua-line-copy">
+          <span class="label">Coming soon</span>
+          <h3>MUAmax Line</h3>
+          <p>Planned for 2027, subject to FDA 510(k) clearance.</p>
+        </div>
+      </article>
     </div>
     <div class="grid-3" style="margin-top:48px;">
       <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
@@ -166,28 +187,31 @@
       <h2>Application</h2>
       <p>MUA components support full-arch fixed restorations on 4–8 implants. The number, positions, and configuration are selected according to the treating clinician's assessment.</p>
     </div>
-    <div class="grid-3" style="margin-top:48px;">
-      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+    <div class="implant-applications mua-applications">
+      <figure class="implant-applications-center">
+        <img src="assets/images/products/features/mua-connection.png" alt="Biodenta Multi-Use Abutment connection with implant and screw" loading="lazy">
+      </figure>
+      <div class="implant-application-card">
         <h4>Four-Implant Configuration</h4>
         <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">A four-implant full-arch configuration may use two axial anterior implants and two tilted or axially placed posterior implants. MUA angulations of 0°, 18° or 30° are selected according to the clinical plan.</p>
       </div>
-      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+      <div class="implant-application-card">
         <h4>Six-Implant Configuration</h4>
         <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Six-implant full-arch rehabilitation can use a mix of 0°, 18° and 30° MUA options to support passive fit and an appropriate prosthetic emergence profile across the arch. Supported by documented clinical cases.</p>
       </div>
-      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+      <div class="implant-application-card">
         <h4>Screw-Retained Bridge</h4>
-        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Multi-unit fixed bridges supported by MUA abutments — delivering a retrievable, cement-free prosthetic solution for partially edentulous arches.</p>
+        <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Fixed bridges supported by Multi-Use Abutments — delivering a retrievable, cement-free prosthetic solution for partially edentulous arches.</p>
       </div>
-      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+      <div class="implant-application-card">
         <h4>Screw-Retained Overdenture</h4>
         <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">A full-arch overdenture can be retained by MUA attachments, with or without MUA sleeves, to improve stability compared with conventional dentures.</p>
       </div>
-      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+      <div class="implant-application-card">
         <h4>Screw-Retained Implant Bar</h4>
         <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">Milled titanium or zirconia bar supported by MUA abutments — a high-stability solution for edentulous patients requiring maximum prosthetic support.</p>
       </div>
-      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:28px;">
+      <div class="implant-application-card">
         <h4>Tilted Implant Correction</h4>
         <p style="font-size:0.875rem;margin-top:8px;color:var(--color-text-muted);">When anatomy requires oblique implant placement (e.g., #24/#26 maxillary tilted implants), 30° MUA corrects emergence angle for a natural-looking final restoration without complex angulated abutments.</p>
       </div>
@@ -240,7 +264,7 @@
 
   <div class="container">
     <div class="footer-bottom">
-      <span>© 2026 biodenta. All rights reserved.</span>
+      <span>© 2027 biodenta. All rights reserved.</span>
       <div class="footer-legal">
         <a href="compatible-systems.html#compatibility-notice">Compatibility &amp; trademarks</a>
         <a href="contact.html">Contact</a>
@@ -249,6 +273,6 @@
   </div>
 </footer>
 <!-- SHARED FOOTER END -->
-<script src="js/main.js"></script>
+<script src="js/main.js?v=20261215-section"></script>
 </body>
 </html>
